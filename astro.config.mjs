@@ -41,8 +41,16 @@ export default defineConfig({
                     lang: 'ja',
                 },
             },
-			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/GVStash' }],
+			social: [
+				{ icon: 'github', label: 'GitHub', href: 'https://github.com/GVStash' },
+				{ icon: 'discord', label: 'Discord', href: 'https://discord.gg/XsTMFpMWH' },
+			],
             sidebar: [
+				{
+					label: 'Overview',
+					translations: { 'zh-CN': '总览', 'zh-TW': '總覽', ja: '概要' },
+					items: [{ autogenerate: { directory: 'overview' } }],
+				},
 				{
 					label: 'Getting Started',
 					translations: { 'zh-CN': '快速开始', 'zh-TW': '快速開始', ja: 'はじめに' },

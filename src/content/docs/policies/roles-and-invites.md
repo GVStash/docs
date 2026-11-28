@@ -1,41 +1,61 @@
 ---
 title: Roles, Invites & Conduct
-description: Invite-only membership policy, invite tree accountability, and community conduct standards.
+description: Invite-only access, account roles, EDIT applications, API fair use, community etiquette, graduated moderation, and appeals.
 sidebar:
   order: 1
 ---
 
-GVStash operates as an **invite-only** community (`require_invite: true`, `require_activation: true`) to protect data quality, prevent automated scraping abuse, and maintain a constructive contributor culture.
+GVStash operates as an invite-only community with email activation to maintain data quality, deter abusive scraping, and sustain a constructive contributor environment.
 
-## 1. Obtaining an Invite
+## 1. Invite-Only Access
 
 There are two legitimate ways to join GVStash:
 
-1. **Member Invites**: Active contributors in good standing periodically receive invite keys based on verified contributions.
-2. **Community Application**: Prospective members may apply through our official community channel by demonstrating Stash usage and familiarity with GVStash guidelines.
+1. **Member invites**: Active contributors in good standing periodically receive invite codes based on their approved contributions.
+2. **Community applications**: Prospective members may apply via our [official Discord server](https://discord.gg/XsTMFpMWH) and confirm familiarity with GVStash guidelines.
 
-:::danger[No Buying or Selling Invites]
-Selling, trading, or publicly posting invite keys is strictly prohibited and will result in permanent bans for both the seller and the buyer.
+:::danger[No Buying, Selling, or Public Distribution of Invites]
+Buying, selling, trading, or publicly posting invite codes is strictly prohibited. All parties involved will be permanently banned.
 :::
 
-## 2. Invite Tree Accountability
+### Thoughtful Inviting
 
-Every invite key is linked to the member who issued it.
+- Invite people you trust to follow GVStash guidelines and behave respectfully.
+- GVStash does **not** apply automatic blanket punishment to inviters for an invitee's isolated mistake. However, inviters **will** be held accountable—including loss of invite privileges or account sanctions—if collusion, ban evasion, vote manipulation, or invite trading is confirmed.
 
-- Invite people you genuinely trust to respect GVStash rules.
-- If an invited account commits severe violations (prohibited content, vandalism, doxxing, API abuse, or invite selling), **the inviter's invite privileges may be suspended or revoked**, and repeated negligence may affect the inviter's own standing.
+## 2. Account Roles & Applying for Edit Access
 
-## 3. Account & API Fair Use
+| Role | Capabilities | How to Obtain |
+| :--- | :--- | :--- |
+| **`READ`** | Scrape metadata, match fingerprints, and submit fingerprints to existing scenes | Granted automatically upon registration and email activation |
+| **`EDIT`** | Create new scenes (via drafts), performers, studios, and submit metadata edits | Read the guidelines, stay reachable on Discord, and apply for moderator review |
+| **`VOTE`** | Vote `YES`, `NO`, or `ABSTAIN` on open community edits | Automatically unlocked after **10 approved edits** |
+| **`EDIT_TAGS`** | Create, categorize, merge, and maintain the controlled tag taxonomy | Granted by moderators upon application |
+| **`MODIFY`** | Adjudicate disputes, handle sensitive merges/deletions, enforce policies | Appointed by site administrators |
 
-- **One account per person**: Creating duplicate accounts to bypass bans, manipulate votes, or farm invites is forbidden.
-- **API rate limits**: Use GVStash through standard Stash client workflows. Bulk scraping of the entire GraphQL database or automated mass downloading of `/images` is prohibited and will trigger automatic blocking or account termination.
+### Upgrading from `READ` to `EDIT`
 
-## 4. Community Conduct & Enforcement
+1. Read our [General Principles & Content Scope](/overview/) and entity guidelines carefully.
+2. Join our [official Discord server](https://discord.gg/XsTMFpMWH) and remain **reachable** there so moderators and reviewers can contact you if issues arise with your edits. Remaining unreachable long-term may result in edit privileges being paused.
+3. Submit a short request in the `#edit-applications` channel; applications are reviewed individually by moderators.
 
-- Treat fellow contributors and moderators with respect—critique **edits**, never **people**.
-- **Enforcement ladder**:
-  1. **Informal warning** for honest mistakes or guideline misunderstandings.
-  2. **Role restriction** (removal of `VOTE`, `EDIT`, or invite privileges) for repeated negligence.
-  3. **Temporary suspension or permanent ban** for bad-faith disruption, harassment, evasion, or any zero-tolerance violation.
+## 3. Account Rules & API Fair Use
 
-Moderators maintain audit logs (`mod_audit_retention_days: 30`) to ensure fair and accountable enforcement.
+- **One account per person**: Registering multiple accounts to bypass bans, manipulate votes, or farm invite codes is strictly prohibited.
+- **Protect your API Key**: Never share your personal API Key publicly or lend it to others. You are responsible for all activity performed under your key.
+- **Anti-scraping & reasonable personal automation**:
+  - **Prohibited**: Full-database scraping, automated bulk downloading of hosted images, or excessive traffic that degrades service stability.
+  - **Permitted**: Normal Stash client integration and **reasonable personal scripts or lightweight automation** for your own library, provided requests remain respectful and non-abusive. *(Large batch metadata edits still require prior `#bulk-edits` approval per the [Edits & Voting Guidelines](/guidelines/voting/).)*
+
+## 4. Community Conduct, Discord Safety & Moderation
+
+- **Critique the edit, not the person**: Treat fellow contributors and moderators with respect. Keep editorial disagreements objective and grounded in published guidelines.
+- **Keep Discord safe**: Never post explicit NSFW imagery or videos directly in our Discord server. Discuss metadata using text, clean non-explicit face crops only when necessary, or links to GVStash pages.
+
+### Graduated Enforcement & Appeals
+
+1. **Friendly reminder**: For honest mistakes or misunderstandings of guidelines.
+2. **Privilege restriction**: Suspending or revoking `VOTE`, `EDIT`, or invite privileges for repeated carelessness, vote abuse, or unresponsiveness.
+3. **Temporary suspension or permanent ban**: For malicious vandalism, harassment, scraping abuse, ban evasion, or any violation of [Zero-Tolerance Prohibitions](/overview/#5-zero-tolerance-prohibitions).
+
+Moderation actions are recorded in audit logs retained for **30 days** to keep enforcement fair and accountable. If you believe an action was taken in error, you may submit a polite appeal via **`admin@gvstash.org`** or by contacting moderators on Discord.

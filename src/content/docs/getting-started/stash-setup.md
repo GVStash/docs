@@ -1,60 +1,60 @@
 ---
 title: Stash Client Setup
-description: Connect your local Stash instance to GVStash for metadata scraping and fingerprint matching.
+description: Connect your local Stash instance to GVStash for metadata scraping, video fingerprint matching, and scene draft submissions.
 sidebar:
   order: 1
 ---
 
-GVStash is a community-maintained **Stash-Box** instance providing structured metadata, cover artwork, and perceptual video fingerprints (`pHash`, `OSHash`, `MD5`) for use with [Stash](https://stashapp.cc/).
+GVStash is a community-maintained **Stash-Box** instance that provides structured metadata, artwork, and perceptual/file fingerprints (`pHash`, `OSHash`, `MD5`) for [Stash](https://stashapp.cc/).
 
 :::note
-GVStash does **not** host or distribute video files. It only indexes metadata, images, and cryptographic/perceptual hashes.
+GVStash **does not host or distribute** any video files—it indexes metadata, official imagery, and video fingerprints only.
 :::
 
-## 1. Obtain Your API Key
+## 1. Retrieve Your API Key
 
 1. Sign in to [gvstash.org](https://gvstash.org).
 2. Click your username in the top-right corner and open **Account / API Key**.
 3. Copy your personal **API Key** (generate one if you have not already).
 
 :::caution[Keep Your API Key Private]
-Never share your API key publicly or include it in screenshots or bug reports. Account activity tied to your key is your responsibility.
+Never share your API Key publicly or expose it in screenshots or support messages. You are responsible for all actions performed with your key.
 :::
 
 ## 2. Add GVStash to Stash
 
 1. Open your local **Stash** web interface.
-2. Go to **Settings → Metadata Providers**.
+2. Navigate to **Settings → Metadata Providers**.
 3. Under **Stash-Box Endpoints**, click **Add Stash-Box Instance** and enter:
    - **Name**: `GVStash`
    - **Endpoint**: `https://gvstash.org/graphql`
-   - **API Key**: *(paste your personal API key)*
-4. Click **Save**.
+   - **API Key**: *(paste your personal API Key)*
+4. Click **Test Credentials** to verify the connection, then click **Save**.
 
 ## 3. Generate Video Fingerprints
 
-GVStash relies heavily on video fingerprints—especially perceptual hashes (`pHash`)—to identify scenes accurately even when filenames differ.
+GVStash relies on video fingerprints—especially perceptual hashes (`pHash`)—to match scenes accurately regardless of filenames.
 
 1. In Stash, go to **Settings → Tasks**.
-2. Enable **Perceptual Hashes (pHash)** and **OSHash** under Generate options.
-3. Run the **Generate** task on your library before running **Identify**.
+2. Under **Generate**, enable **Perceptual Hashes (pHash)** and **OSHash**.
+3. Run **Generate** on your library before running **Identify**.
 
-## 4. Identify & Tag Your Library
+## 4. Identify & Scrape Your Library
 
-1. Go to **Settings → Tasks → Identify** (or open a single scene and click **Tagger**).
+1. Go to **Settings → Tasks → Identify** (or open **Tagger** on an individual scene).
 2. Select **GVStash** as your Stash-Box source.
-3. Configure which fields you want to import (Title, Date, Studio, Performers, Tags, Cover Image, URLs).
+3. Choose the metadata fields you want to import (Title, Code, Date, Studio, Performers, Tags, Cover Image, URLs, etc.).
 4. Run **Identify** to match local files against GVStash fingerprints.
 
-## 5. Submitting Scene Drafts
+## 5. Submit a Scene Draft
 
-Because GVStash requires verified file fingerprints for new scenes (`require_scene_draft` is enabled), new scenes should be submitted directly from Stash:
+New scenes on GVStash must be submitted from a local Stash client as drafts so every new record includes genuine fingerprints and verified technical metadata:
 
-1. Open the unmatched scene in your local Stash instance.
-2. Fill in accurate local metadata (or attach a cover image) if desired.
-3. Click the **Stash-Box** action menu and choose **Submit as Draft → GVStash**.
-4. Open the generated draft on [gvstash.org](https://gvstash.org/drafts) within **24 hours** to complete details, cite sources, and submit it for community voting.
+1. Open an unmatched scene in your local Stash instance.
+2. Fill in accurate local metadata and cover artwork if convenient.
+3. Open the **Stash-Box** action menu and choose **Submit as Draft → GVStash**.
+4. Within **24 hours**, open [gvstash.org/drafts](https://gvstash.org/drafts), complete all required fields and verifiable sources, and submit the draft for community review.
 
 :::tip
-Drafts automatically expire after **24 hours** if not submitted. Always double-check that your scene has a valid `pHash` before submitting a draft.
+Unsubmitted drafts expire automatically after **24 hours**. Always make sure your local scene has a valid `pHash` before submitting a draft.
 :::

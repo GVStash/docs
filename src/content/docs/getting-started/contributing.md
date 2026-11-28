@@ -1,32 +1,38 @@
 ---
 title: Contributing to GVStash
-description: How new members progress from read-only access to submitting edits and voting.
+description: How new members progress from READ to EDIT and VOTE, plus a checklist before submitting your first edit.
 sidebar:
   order: 2
 ---
 
-GVStash relies on collaborative curation. Every addition, update, merge, or deletion goes through a transparent edit and voting workflow to keep database quality high.
+GVStash thrives on community collaboration. Every addition, correction, merge, or deletion goes through a transparent edit and voting workflow to keep the database accurate and reliable.
 
-## Contributor Progression
+## Role Progression
 
 | Role | Capabilities | How to Obtain |
 | :--- | :--- | :--- |
-| **Read** (`READ`) | Scrape metadata, match fingerprints, submit fingerprints on existing scenes | Granted automatically upon invite-based registration |
-| **Edit** (`EDIT`) | Submit new scenes (via Drafts), performers, studios, and metadata updates | Request upgrade via community channels after reading the Guidelines |
-| **Vote** (`VOTE`) | Vote `YES`, `NO`, or `ABSTAIN` on open community edits | Automatically unlocked once you reach the approved-edit threshold (default: 20 approved edits) |
-| **Edit Tags** (`EDIT_TAGS`) | Create, merge, and maintain the controlled Tag taxonomy | Granted by moderators upon application |
-| **Moderator** (`MODIFY`) | Resolve disputes, handle destructive merges/deletions, enforce policies | Appointed by site administrators |
+| **`READ`** | Scrape metadata, match fingerprints, and submit fingerprints to existing scenes | Automatic upon registration and email activation |
+| **`EDIT`** | Create new scenes (via Stash drafts), performers, studios, and submit metadata updates | Read the guidelines, join Discord, and apply in `#edit-applications` |
+| **`VOTE`** | Cast `YES`, `NO`, or `ABSTAIN` votes on open community edits | Automatically unlocked after **10 approved edits** |
+| **`EDIT_TAGS`** | Create, categorize, merge, and maintain the controlled tag taxonomy | Granted by moderators upon application |
+| **`MODIFY`** | Adjudicate disputes, handle sensitive merges/deletions, enforce policies | Appointed by site administrators |
 
-## Your First Edit Checklist
+## How to Apply for `EDIT` Access
 
-Before submitting your first edit, verify all of the following:
+1. Read our [General Principles & Content Scope](/overview/) and the guidelines for [Scenes](/guidelines/scenes/), [Performers](/guidelines/performers/), [Studios](/guidelines/studios/), [Tags](/guidelines/tags/), and [Edits & Voting](/guidelines/voting/).
+2. Join our [official Discord server](https://discord.gg/XsTMFpMWH) and stay reachable there so moderators and reviewers can contact you if questions come up about your submissions.
+3. Submit a short request in the `#edit-applications` channel for moderator review.
 
-1. **Search thoroughly first** — check by studio code, performer aliases, release date, and URL to avoid creating duplicates.
-2. **Submit scenes via Stash Drafts** — direct manual scene creation is disabled to ensure authentic fingerprints and technical metadata.
-3. **Include verifiable sources** — always explain where your information came from in the **Edit Comment** (e.g., official studio page URL, catalog number, release date verification).
-4. **Follow formatting rules** — review the [Guidelines](/guidelines/) for [Scenes](/guidelines/scenes/), [Performers](/guidelines/performers/), [Studios](/guidelines/studios/), and [Tags](/guidelines/tags/).
-5. **Respond to feedback** — each open edit may be updated up to **3 times**. If a reviewer asks for a correction, update your edit rather than letting it fail.
+## First-Edit Checklist
 
-:::tip[Start Small]
-Great first contributions include adding missing release codes, linking official studio URLs, adding performer aliases, or submitting clean `pHash` fingerprints for existing scenes.
+Before submitting your first edit, verify each of the following:
+
+1. **Search thoroughly first** — check catalog codes, native and romanized aliases, release dates, studios, and official URLs to avoid duplicates.
+2. **Use Stash drafts for new scenes** — submit new scenes from your local Stash client with genuine `pHash` / `OSHash` fingerprints and accurate duration.
+3. **Cite verifiable sources in English** — explain *what* changed, *why*, and include official URLs or catalog codes in the **Edit Comment**.
+4. **Follow entity formatting rules** — double-check mandatory Studio Codes, Latin-script Performer and Studio primary names, and mandatory Disambiguation for single-word or coded stage names.
+5. **Respond to reviewer feedback** — open edits can be updated up to **3 times**. When a voter points out a fixable issue, update your edit rather than letting it fail.
+
+:::tip[Great First Contributions]
+Ideal first edits include adding missing official catalog codes, attaching verified official URLs, adding native-script performer or studio aliases, and submitting clean `pHash` fingerprints to existing scenes.
 :::

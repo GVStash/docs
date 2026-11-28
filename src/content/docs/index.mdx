@@ -1,7 +1,8 @@
 ---
 title: GVStash Docs
-description: Official guidelines, setup guides, and community policies for GVStash.
+description: Official guidelines, setup guides, FAQ, and community policies for GVStash.
 template: splash
+lastUpdated: false
 hero:
   tagline: Metadata & fingerprint database guidelines for the GVStash community.
   image:
@@ -9,7 +10,7 @@ hero:
     alt: GVStash Logo
   actions:
     - text: Read Guidelines
-      link: /guidelines/
+      link: /overview/
       icon: right-arrow
     - text: Connect Stash
       link: /getting-started/stash-setup/
@@ -22,72 +23,28 @@ hero:
         target: _blank
         rel: noopener noreferrer
 ---
-<div class="not-content gv-index">
-  <section class="gv-section">
-    <div class="gv-section-head"><span>01</span> Getting Started</div>
-    <div class="gv-rows">
-      <a class="gv-row" href="/getting-started/stash-setup/">
-        <span class="gv-row-title">Stash Client Setup</span>
-        <span class="gv-row-desc">Configure graphql endpoint, API key, and pHash drafts</span>
-        <span class="gv-row-arrow">→</span>
-      </a>
-      <a class="gv-row" href="/getting-started/contributing/">
-        <span class="gv-row-title">Contributing to GVStash</span>
-        <span class="gv-row-desc">Progression from READ to EDIT and VOTE</span>
-        <span class="gv-row-arrow">→</span>
-      </a>
-    </div>
-  </section>
 
-  <section class="gv-section">
-    <div class="gv-section-head"><span>02</span> Guidelines</div>
-    <div class="gv-rows">
-      <a class="gv-row" href="/guidelines/">
-        <span class="gv-row-title">Overview &amp; Scope</span>
-        <span class="gv-row-desc">Canonical English policy, inclusion criteria, zero-tolerance rules</span>
-        <span class="gv-row-arrow">→</span>
-      </a>
-      <a class="gv-row" href="/guidelines/scenes/">
-        <span class="gv-row-title">Scenes</span>
-        <span class="gv-row-desc">Titles, studio codes, DVD splitting, fingerprints, covers</span>
-        <span class="gv-row-arrow">→</span>
-      </a>
-      <a class="gv-row" href="/guidelines/performers/">
-        <span class="gv-row-title">Performers</span>
-        <span class="gv-row-desc">Stage names, aliases, disambiguation, privacy boundaries</span>
-        <span class="gv-row-arrow">→</span>
-      </a>
-      <a class="gv-row" href="/guidelines/studios/">
-        <span class="gv-row-title">Studios</span>
-        <span class="gv-row-desc">Parent/child hierarchies, fan-platform creators, logos</span>
-        <span class="gv-row-arrow">→</span>
-      </a>
-      <a class="gv-row" href="/guidelines/tags/">
-        <span class="gv-row-title">Tags</span>
-        <span class="gv-row-desc">Controlled taxonomy, categories, multilingual aliases</span>
-        <span class="gv-row-arrow">→</span>
-      </a>
-      <a class="gv-row" href="/guidelines/voting/">
-        <span class="gv-row-title">Voting Etiquette</span>
-        <span class="gv-row-desc">Source citations, review rules, merge and delete standards</span>
-        <span class="gv-row-arrow">→</span>
-      </a>
-    </div>
-  </section>
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
 
-  <section class="gv-section">
-    <div class="gv-section-head"><span>03</span> Community &amp; Policies</div>
-    <div class="gv-rows">
-      <a class="gv-row" href="/policies/roles-and-invites/">
-        <span class="gv-row-title">Roles, Invites &amp; Conduct</span>
-        <span class="gv-row-desc">Invite-only access, invite tree accountability, API fair use</span>
-        <span class="gv-row-arrow">→</span>
-      </a>
-      <a class="gv-row" href="/policies/dmca-and-privacy/">
-        <span class="gv-row-title">DMCA, Privacy &amp; Takedowns</span>
-        <span class="gv-row-desc">Abuse reporting, copyright takedowns, performer removal</span>
-        <span class="gv-row-arrow">→</span>
-      </a>
-    </div>
-  </section>
-</div>
+<CardGrid>
+  <LinkCard
+    title="Overview"
+    description="Mission, canonical English policy, live-action GV scope, and zero-tolerance rules."
+    href="/overview/"
+  />
+  <LinkCard
+    title="Getting Started"
+    description="Stash client setup, contributing roadmap, and frequently asked questions."
+    href="/getting-started/stash-setup/"
+  />
+  <LinkCard
+    title="Guidelines"
+    description="Standards for Scenes, Performers, Studios, Tags, and Edits & Voting."
+    href="/guidelines/scenes/"
+  />
+  <LinkCard
+    title="Community & Policies"
+    description="Invite-only access, API fair use, moderation, DMCA, and performer privacy."
+    href="/policies/roles-and-invites/"
+  />
+</CardGrid>

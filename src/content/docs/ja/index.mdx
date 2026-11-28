@@ -1,7 +1,8 @@
 ---
 title: GVStash ドキュメント
-description: GVStash の公式ガイドライン、クライアント設定手順、およびコミュニティポリシー。
+description: GVStash の公式ガイドライン、クライアント設定手順、FAQ、およびコミュニティポリシー。
 template: splash
+lastUpdated: false
 hero:
   tagline: GVStash コミュニティのためのメタデータおよび動画フィンガープリントデータベース・ガイドライン。
   image:
@@ -9,7 +10,7 @@ hero:
     alt: GVStash Logo
   actions:
     - text: ガイドラインを読む
-      link: /ja/guidelines/
+      link: /ja/overview/
       icon: right-arrow
     - text: Stash を接続する
       link: /ja/getting-started/stash-setup/
@@ -22,72 +23,28 @@ hero:
         target: _blank
         rel: noopener noreferrer
 ---
-<div class="not-content gv-index">
-  <section class="gv-section">
-    <div class="gv-section-head"><span>01</span> はじめに</div>
-    <div class="gv-rows">
-      <a class="gv-row" href="/ja/getting-started/stash-setup/">
-        <span class="gv-row-title">Stash クライアント設定</span>
-        <span class="gv-row-desc">GraphQL エンドポイント、API キー、pHash ドラフト提出の設定</span>
-        <span class="gv-row-arrow">→</span>
-      </a>
-      <a class="gv-row" href="/ja/getting-started/contributing/">
-        <span class="gv-row-title">GVStash への貢献方法</span>
-        <span class="gv-row-desc">READ から EDIT・VOTE への権限昇格と初回編集チェックリスト</span>
-        <span class="gv-row-arrow">→</span>
-      </a>
-    </div>
-  </section>
 
-  <section class="gv-section">
-    <div class="gv-section-head"><span>02</span> ガイドライン</div>
-    <div class="gv-rows">
-      <a class="gv-row" href="/ja/guidelines/">
-        <span class="gv-row-title">ガイドライン概要・収録範囲</span>
-        <span class="gv-row-desc">英語基準ポリシー、収録基準、即時禁止事項</span>
-        <span class="gv-row-arrow">→</span>
-      </a>
-      <a class="gv-row" href="/ja/guidelines/scenes/">
-        <span class="gv-row-title">シーン（Scenes）</span>
-        <span class="gv-row-desc">タイトル表記、品番コード、DVD 分割、フィンガープリント、カバー画像</span>
-        <span class="gv-row-arrow">→</span>
-      </a>
-      <a class="gv-row" href="/ja/guidelines/performers/">
-        <span class="gv-row-title">出演者（Performers）</span>
-        <span class="gv-row-desc">芸名、別名管理、同名区別、プライバシー保護の境界</span>
-        <span class="gv-row-arrow">→</span>
-      </a>
-      <a class="gv-row" href="/ja/guidelines/studios/">
-        <span class="gv-row-title">レーベル・スタジオ（Studios）</span>
-        <span class="gv-row-desc">親/子レーベル階層、個人クリエイター、ロゴ基準</span>
-        <span class="gv-row-arrow">→</span>
-      </a>
-      <a class="gv-row" href="/ja/guidelines/tags/">
-        <span class="gv-row-title">タグ（Tags）</span>
-        <span class="gv-row-desc">管理されたタグ体系、カテゴリ分類、多言語エイリアス</span>
-        <span class="gv-row-arrow">→</span>
-      </a>
-      <a class="gv-row" href="/ja/guidelines/voting/">
-        <span class="gv-row-title">編集・投票マナー</span>
-        <span class="gv-row-desc">出典記載ルール、投票基準、統合・削除ポリシー</span>
-        <span class="gv-row-arrow">→</span>
-      </a>
-    </div>
-  </section>
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
 
-  <section class="gv-section">
-    <div class="gv-section-head"><span>03</span> コミュニティとポリシー</div>
-    <div class="gv-rows">
-      <a class="gv-row" href="/ja/policies/roles-and-invites/">
-        <span class="gv-row-title">権限・招待制・行動規範</span>
-        <span class="gv-row-desc">招待制アクセス、招待ツリー連帯責任、API 適正利用</span>
-        <span class="gv-row-arrow">→</span>
-      </a>
-      <a class="gv-row" href="/ja/policies/dmca-and-privacy/">
-        <span class="gv-row-title">DMCA・プライバシー・削除申請</span>
-        <span class="gv-row-desc">違反報告、著作権画像の削除、出演者プライバシー申請</span>
-        <span class="gv-row-arrow">→</span>
-      </a>
-    </div>
-  </section>
-</div>
+<CardGrid>
+  <LinkCard
+    title="概要"
+    description="基本方針、英語基準ポリシー、実写 GV の収録基準、即時禁止事項。"
+    href="/ja/overview/"
+  />
+  <LinkCard
+    title="はじめに"
+    description="Stash クライアント設定、貢献ステップ、よくある質問（FAQ）。"
+    href="/ja/getting-started/stash-setup/"
+  />
+  <LinkCard
+    title="ガイドライン"
+    description="シーン・出演者・スタジオ・12 カテゴリタグ体系および編集・投票基準。"
+    href="/ja/guidelines/scenes/"
+  />
+  <LinkCard
+    title="コミュニティとポリシー"
+    description="招待制アクセス、API 適正利用、モデレーション、DMCA、プライバシー申請。"
+    href="/ja/policies/roles-and-invites/"
+  />
+</CardGrid>

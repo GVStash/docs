@@ -1,46 +1,69 @@
 ---
-title: Editing & Voting Etiquette
-description: Source citation requirements, voting behavior rules, and destructive edit (merge/delete) policies.
+title: Edits & Voting Guidelines
+description: Edit comments, tiered sourcing standards, bulk-edit approval, voting thresholds, destructive edit cooldowns, and community voting etiquette.
 sidebar:
-  order: 6
+  order: 5
 ---
 
-Community voting is the backbone of GVStash data integrity. Good voting is collaborative, objective, and grounded in these guidelines.
+Peer review and community voting protect the accuracy of GVStash. Good editorial collaboration is objective, well-sourced, and constructive.
 
-## 1. Citations & Edit Comments
+## 1. Edit Comments & Sourcing
 
-- **No source, no approval**: Every non-trivial edit must include a clear explanation or verifiable reference in the **Edit Comment** (official URL, catalog code, timestamp, or cross-reference).
-- **Explain changes concisely**: For updates, briefly state *what* changed and *why* (e.g., *"Corrected release date per official studio page; added missing performer alias"*).
-- **No piracy links**: Never paste pirate streaming or file-host URLs as sources.
+All edit comments and on-site review notes must be written in **English**.
 
-## 2. Voting Rules
+### Tiered Sourcing Requirements
 
-Once you unlock the `VOTE` role, you are trusted to verify edits carefully before casting a vote.
+- **New entries and substantive edits**: Creating new records or modifying core metadata (titles, catalog codes, release dates, studios, performers, URLs, merges, or deletions) **must** explain *what* changed, *why*, and provide **verifiable sources** (such as official studio URLs, catalog numbers, footage timestamps, or cross-comparison evidence).
+  - Even if a question was resolved on Discord first, always record the final sources and reasoning in the on-site **Edit Comment** so the full history remains permanently attached to the database entry.
+- **Minor fixes and self-evident corrections**: Fixing obvious typos, stripping piracy prefixes, or adding clearly visible tags only requires a brief note stating what was fixed.
 
-- **Verify before voting `YES`**: Never "rubber-stamp" edits blindly or trade reciprocal `YES` votes with friends. Confirm that the title, code, studio, date, performers, and images actually comply with guidelines.
-- **Always explain a `NO` vote**: Voting `NO` without leaving a comment is not allowed. Cite the specific guideline section (a direct link to `docs.gvstash.org` is ideal) and explain how the submitter can fix the issue.
-- **Give submitters a chance to fix minor issues**: Every edit can be updated up to **3 times** (`edit_update_limit: 3`). For minor typos or missing fields, leave a helpful comment first—or vote `ABSTAIN` with feedback—before rejecting outright.
-- **Abstain when unsure**: If you cannot verify a claim (for example, an unfamiliar regional studio or performer), click `ABSTAIN` or skip the edit rather than guessing.
+### Prohibited Submissions
 
-:::caution[Abuse of Voting Privileges]
-Consistent blind voting, unexplained `NO` votes, or retaliatory voting will result in revocation of the `VOTE` role.
+- **Low-effort edits**: Submitting sparse entries with missing required fields, making unexplained overwrites, or repeatedly ignoring reviewer feedback will lead to rejection and potential loss of edit privileges.
+- **Piracy sources**: Never paste piracy streaming URLs, torrent trackers, or file-sharing links as verification sources.
+
+## 2. Updating, Cancelling & Bulk Edits
+
+- **Updating pending edits**: Every open edit may be updated up to **3 times**. When a reviewer flags a fixable issue, update your open edit rather than abandoning it.
+- **Cancelling edits**: You may cancel your own open edit if submitted by mistake, but **cancellations are permanent and cannot be undone**.
+- **Bulk edits & script-assisted submissions**: Before running large-scale updates, studio-wide renames, or automated/script-assisted batch submissions, **request prior approval** in the `#bulk-edits` channel on our [official Discord server](https://discord.gg/XsTMFpMWH). Starting with a small test batch is strongly recommended so reviewers are not flooded.
+
+## 3. Voting Mechanics & Thresholds
+
+- **Unlocking voting rights (`VOTE`)**: Voting privileges are automatically unlocked once you reach **10 approved edits**.
+- **Standard (non-destructive) edits** *(creating or editing records)*:
+  - Standard voting window: **4 days (96 hours)**.
+  - Early resolution: Passes or fails immediately upon receiving **3 unanimous `YES` or `NO` votes**.
+  - Expiration outcome: If votes are mixed or fewer than 3 votes are cast, the edit resolves when the 4-day window ends; a **net total of 0 votes passes** automatically.
+- **Destructive edits** *(Merges & Deletions)*:
+  - Mandatory cooldown: Must remain open for at least **48 hours (2 days)** even if unanimous votes are cast early, giving the community time to catch erroneous merges or deletions.
+  - Expiration outcome: Unlike standard edits, a **net total of 0 votes results in rejection**—destructive edits require positive community consensus to apply.
+
+*(Note: During early growth periods, administrators may temporarily adjust voting parameters if needed to keep review queues healthy.)*
+
+## 4. Voting Etiquette
+
+Once you unlock `VOTE`, the community trusts you to verify every submission before casting a vote.
+
+- **Verify before voting `YES`**: Never rubber-stamp edits, trade reciprocal votes, or solicit `YES` votes on Discord. Check titles, codes, studios, dates, performers, sources, and images against GVStash guidelines.
+- **Always explain `NO` votes**: Never cast an unexplained `NO` vote. Cite the specific guideline violated (ideally linking directly to `docs.gvstash.org`) and explain clearly how the submitter can fix the edit.
+- **Help submitters fix minor issues**: For small mistakes such as a typo, missing catalog code, or overlooked alias, prefer leaving a polite comment or voting `ABSTAIN` with suggestions so the submitter can use their pending updates rather than rejecting outright.
+- **Abstain when unable to verify**: If an edit involves a regional studio, language, or performer you cannot reliably verify, skip it or select `ABSTAIN` (which also clears a previous vote).
+
+:::caution[Revocation of Privileges]
+Repeated blind voting, unexplained `NO` votes, retaliatory voting, vote solicitation, or persistent low-effort editing will result in revocation of `VOTE` or `EDIT` privileges.
 :::
 
-## 3. Voting Windows & Thresholds
+## 5. Merge & Delete Policy Summary
 
-- **Standard edits** remain open for the configured voting period (standard: **4 days** / 96 hours) unless they reach the early consensus threshold (standard: **3 unanimous votes**).
-- **Destructive edits** (Merges and Deletions) are subject to a mandatory minimum review window (**48 hours**) even if votes accumulate quickly, giving the community time to catch mistakes.
+### Merging Duplicate Records
 
-*(Note: During GVStash's early cold-start phase, administrators may temporarily use shorter voting periods and lower thresholds to keep reviews moving smoothly.)*
+- **Preserve the stronger target**: Merge into the older entry or the entry with more valid fingerprints and linked records so existing StashID bindings are not disrupted.
+- Always document objective proof that both entries represent the same entity in the **Edit Comment**.
 
-## 4. Merge & Delete Policy
+### Deleting Records
 
-### Merging Duplicates
-When merging duplicate Scenes, Performers, or Studios:
-- **Keep the older / better-populated target**: Preserve the entity that was created earlier, has more attached fingerprints, or is already widely linked by Stash clients—this avoids breaking existing users' Stash IDs.
-- Always explain why the two entities are confirmed duplicates in the Edit Comment.
+Deletion is strictly limited to:
 
-### Deleting Entries
-Deletion is strictly reserved for:
-- Content violating [Zero-Tolerance Prohibitions](/guidelines/#3-zero-tolerance-prohibitions) (report immediately to moderators as well).
-- Completely fabricated, empty, or out-of-scope entries that cannot be merged into a valid record.
+- Content violating [Zero-Tolerance Prohibitions](/overview/#5-zero-tolerance-prohibitions) (also report immediately to **`admin@gvstash.org`**).
+- Fabricated, empty, or clearly out-of-scope entries that cannot be merged into a valid record.

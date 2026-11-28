@@ -1,7 +1,8 @@
 ---
 title: GVStash 文件
-description: GVStash 官方編輯規範、用戶端設定指南與社群政策。
+description: GVStash 官方編輯規範、用戶端設定指南、常見問題與社群政策。
 template: splash
+lastUpdated: false
 hero:
   tagline: 專為 GVStash 社群打造的詮釋資料與影片指紋資料庫規範指南。
   image:
@@ -9,7 +10,7 @@ hero:
     alt: GVStash Logo
   actions:
     - text: 閱讀編輯規範
-      link: /zh-tw/guidelines/
+      link: /zh-tw/overview/
       icon: right-arrow
     - text: 連接 Stash 用戶端
       link: /zh-tw/getting-started/stash-setup/
@@ -22,72 +23,28 @@ hero:
         target: _blank
         rel: noopener noreferrer
 ---
-<div class="not-content gv-index">
-  <section class="gv-section">
-    <div class="gv-section-head"><span>01</span> 快速開始</div>
-    <div class="gv-rows">
-      <a class="gv-row" href="/zh-tw/getting-started/stash-setup/">
-        <span class="gv-row-title">Stash 用戶端設定</span>
-        <span class="gv-row-desc">設定 GraphQL 端點、API Key、指紋比對與提交草稿</span>
-        <span class="gv-row-arrow">→</span>
-      </a>
-      <a class="gv-row" href="/zh-tw/getting-started/contributing/">
-        <span class="gv-row-title">參與貢獻</span>
-        <span class="gv-row-desc">從 READ 晉升至 EDIT 與 VOTE 的權限路徑與首次編輯檢查清單</span>
-        <span class="gv-row-arrow">→</span>
-      </a>
-    </div>
-  </section>
 
-  <section class="gv-section">
-    <div class="gv-section-head"><span>02</span> 編輯規範</div>
-    <div class="gv-rows">
-      <a class="gv-row" href="/zh-tw/guidelines/">
-        <span class="gv-row-title">規範總覽與收錄範圍</span>
-        <span class="gv-row-desc">英文基準政策、收錄標準與零容忍紅線</span>
-        <span class="gv-row-arrow">→</span>
-      </a>
-      <a class="gv-row" href="/zh-tw/guidelines/scenes/">
-        <span class="gv-row-title">場景規範（Scenes）</span>
-        <span class="gv-row-desc">標題與多語命名、片商番號、合輯拆分、指紋與封面標準</span>
-        <span class="gv-row-arrow">→</span>
-      </a>
-      <a class="gv-row" href="/zh-tw/guidelines/performers/">
-        <span class="gv-row-title">演員規範（Performers）</span>
-        <span class="gv-row-desc">藝名、別名管理、同名消歧、頭像標準與隱私紅線</span>
-        <span class="gv-row-arrow">→</span>
-      </a>
-      <a class="gv-row" href="/zh-tw/guidelines/studios/">
-        <span class="gv-row-title">片商規範（Studios）</span>
-        <span class="gv-row-desc">母子片商層級、獨立創作者頻道、別名與 Logo 標準</span>
-        <span class="gv-row-arrow">→</span>
-      </a>
-      <a class="gv-row" href="/zh-tw/guidelines/tags/">
-        <span class="gv-row-title">標籤規範（Tags）</span>
-        <span class="gv-row-desc">受控標籤分類體系、客觀標註原則與多語別名提案</span>
-        <span class="gv-row-arrow">→</span>
-      </a>
-      <a class="gv-row" href="/zh-tw/guidelines/voting/">
-        <span class="gv-row-title">編輯與投票禮儀</span>
-        <span class="gv-row-desc">來源引用要求、投票準則與合併／刪除審核標準</span>
-        <span class="gv-row-arrow">→</span>
-      </a>
-    </div>
-  </section>
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
 
-  <section class="gv-section">
-    <div class="gv-section-head"><span>03</span> 社群與政策</div>
-    <div class="gv-rows">
-      <a class="gv-row" href="/zh-tw/policies/roles-and-invites/">
-        <span class="gv-row-title">角色、邀請制與行為準則</span>
-        <span class="gv-row-desc">邀請準入機制、邀請樹連帶責任與 API 合理使用</span>
-        <span class="gv-row-arrow">→</span>
-      </a>
-      <a class="gv-row" href="/zh-tw/policies/dmca-and-privacy/">
-        <span class="gv-row-title">DMCA、隱私與下架政策</span>
-        <span class="gv-row-desc">違規檢舉、版權圖片移除與演員隱私下架管道</span>
-        <span class="gv-row-arrow">→</span>
-      </a>
-    </div>
-  </section>
-</div>
+<CardGrid>
+  <LinkCard
+    title="總覽"
+    description="站點定位、英文權威基準、真人 GV 收錄標準與零容忍紅線。"
+    href="/zh-tw/overview/"
+  />
+  <LinkCard
+    title="快速開始"
+    description="Stash 用戶端設定、參與貢獻路徑與高頻常見問題（FAQ）。"
+    href="/zh-tw/getting-started/stash-setup/"
+  />
+  <LinkCard
+    title="編輯規範"
+    description="場景、演員、片商、受控 12 大標籤體系及編輯與社群投票規範。"
+    href="/zh-tw/guidelines/scenes/"
+  />
+  <LinkCard
+    title="社群與政策"
+    description="邀請制准入、API 合理使用、分級處置、DMCA 與演員隱私政策。"
+    href="/zh-tw/policies/roles-and-invites/"
+  />
+</CardGrid>

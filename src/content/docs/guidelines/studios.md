@@ -1,34 +1,73 @@
 ---
 title: Studio Guidelines
-description: Standards for studio hierarchies, independent creator studios, aliases, and logos.
+description: Studio inclusion criteria, banned studios policy, commercial parent/child hierarchies, standalone independent creator studios, naming, logos, and merging rules.
 sidebar:
-  order: 4
+  order: 3
 ---
 
-Clean studio hierarchies make it easy to browse catalogs, group related scenes, and avoid fragmented duplicates.
+A clean studio hierarchy keeps catalogs organized, links related releases reliably, and prevents duplicate or fragmented studio entries.
 
-## 1. Parent & Child Studio Hierarchy
+## 1. Studio Eligibility & Banned Studios
 
-Many GV production companies operate a parent house with multiple sub-labels, series imprints, or network sites.
+### Eligible Studios
 
-- **Parent Studio**: The main production company or network (e.g., `COAT Corporation`, `Men.com`).
-- **Child Studio**: Official sub-labels, long-running imprints, or distinct network sub-sites under that parent.
-- **Avoid creating studios for short series**: A short DVD trilogy or temporary theme series should remain under its imprint studio and use consistent titles/codes rather than fragmenting the studio list.
+GVStash catalogs the following studio types:
 
-## 2. Independent & Fan-Platform Creators
+- **Commercial studios & networks**: Active commercial GV production companies, distribution networks, and official imprints/sub-sites.
+- **Classic & defunct commercial studios**: Historical commercial GV studios whose legacy releases remain in scope.
+- **Independent creator studios**: Individual or self-produced creator channels publishing full-length releases on eligible age-verified platforms (OnlyFans, JustForFans, MyFans, Fansly, ManyVids, etc.).
 
-For verifiable solo or creator-run channels (OnlyFans, JustForFans, MyFans, etc.):
+### Banned Studios Policy
 
-- Create a Studio using the **creator's official channel or brand name** (e.g., `CreatorName (OnlyFans)` only if disambiguation from a commercial studio is needed; otherwise keep the clean brand name).
-- Do **not** set the platform itself (such as `OnlyFans` or `JustForFans`) as the sole studio for thousands of unrelated creators—if a platform studio is used at all, use it strictly as a **Parent Studio** grouping individual creator child studios.
+:::danger[Prohibited Studios]
+Studios with a documented pattern of underage or suspected underage content, non-consensual or hidden-camera footage, or systemic failure to enforce legal age verification are **banned** from GVStash.
+:::
 
-## 3. Studio Naming, Aliases & URLs
+- All scenes originating from a banned studio are excluded from GVStash.
+- If you suspect a studio violates our safety or compliance standards, report it to moderators via our [official Discord server](https://discord.gg/XsTMFpMWH) or **`admin@gvstash.org`**.
 
-- **Primary Name**: Use the studio's official Romanized or English brand name consistently.
-- **Aliases**: Add native-script names (Japanese/Chinese), official abbreviations, and former studio names to **Aliases**.
-- **URLs**: Link only to the studio's official website, official storefront, or verified creator page (never piracy aggregators).
+## 2. Commercial Parent & Child Hierarchy
 
-## 4. Studio Logos
+Many commercial GV companies operate as an umbrella network with multiple sub-brands or imprints.
 
-- Upload crisp, high-resolution official studio logos—prefer **transparent-background PNGs** or clean wide banners.
-- Do not upload blurry screenshots, watermarked images, or unrelated promotional posters as a studio logo.
+- **Parent Studio**: The main production company, studio group, or distribution network (e.g., `COAT Corporation`, `Men.com`).
+- **Child Studio**: An official sub-brand, standalone sub-site, or formal release imprint/label with its own distinct brand identity or dedicated official site section (e.g., `COAT WEST` under `COAT Corporation`).
+- **Do not create studios for ordinary DVD series**: Short-run thematic DVD series, trilogies, or temporary themed collections without standalone imprint branding must remain under their parent studio and be distinguished through Scene titles and catalog codes rather than fragmenting the studio directory.
+
+## 3. Independent Creators & Subscription Platforms
+
+Independent creators frequently publish across multiple subscription platforms and also collaborate with commercial studios.
+
+- **Standalone top-level Studio**: Create an individual top-level Studio under the creator's official brand or channel name.
+- **No platform-level Parent Studio**: Do **not** nest independent creators under a platform parent studio (such as `OnlyFans` or `JustForFans`), and **never** assign a platform name itself directly as a scene's Studio.
+  - Scenes self-released by the creator belong to the creator's standalone Studio.
+  - Scenes filmed for a commercial studio belong to that commercial studio.
+- **Platform visibility via URLs**: List all of the creator's official subscription platform profiles (OnlyFans, JustForFans, MyFans, Fansly, etc.) in the Studio's **URLs** field so users can immediately see where they publish.
+- **Disambiguating name collisions**: Keep the creator's Studio name clean; append a concise qualifier (such as `Name (Creator)`) **only** when necessary to distinguish it from an identically named commercial studio.
+
+## 4. Naming, Aliases & URLs
+
+- **Primary Name**: Standardized in **Latin script**—use the official English brand name, or standard romanization/pinyin for Japanese, Chinese, Korean, and other non-Latin studio names (matching our [Performer Guidelines](/guidelines/performers/)).
+- **Aliases**: Record native-script names (Japanese, Chinese, Korean, etc.), official abbreviations/acronyms, and former historical names in the **Aliases** field.
+- **URLs**: Link only to official studio websites, official storefronts, verified creator platform profiles, or clean metadata reference pages when the original website is defunct. Never link to piracy aggregators or unauthorized file-sharing sites.
+
+## 5. Studio Logos (Studio Images)
+
+- **Preferred formats**: Upload the **latest official primary logo**, prioritizing **SVG** or **transparent-background PNG** (or a clean, high-resolution wide wordmark when no transparent asset is available).
+- **Prohibited images**:
+  - Temporary holiday or seasonal logo variants whenever a standard primary logo is available.
+  - Blurry screenshots, unrelated promotional posters, or images bearing third-party watermarks.
+
+## 6. Merging & Deleting Studios
+
+### Merging Studios
+
+- When merging duplicate entries or studio rebrands, merge into the studio with **more linked scenes or an earlier creation date**.
+- Preserve previous brand names and abbreviations under **Aliases**, and explain the relationship with verifiable sources in the **Edit Comment**.
+
+### Deleting Studios
+
+Studio deletion is strictly limited to:
+
+- Empty, fabricated, or erroneous studio entries that cannot be merged into an existing record.
+- Studios clearly outside GVStash's scope or removed under our Banned Studios policy.
