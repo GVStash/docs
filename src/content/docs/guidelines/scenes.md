@@ -57,7 +57,7 @@ GVStash aligns scene structure with each release's **official first-party distri
 ### Studio
 
 - Assign the scene to the most specific **Child Studio / Imprint** when one applies; otherwise assign the primary commercial studio.
-- For independent creator releases, assign the creator's own standalone Studio—never a generic platform name (see the [Studio Guidelines](/guidelines/studios/)).
+- For independent creator releases, assign the creator's own Studio—never the platform Parent Studio itself (see the [Studio Guidelines](/guidelines/studios/)).
 
 ### Performers & Scene Credits (`As`)
 

@@ -57,7 +57,7 @@ GVStash 依據作品的**第一方官方發行形態**決定建檔結構：
 ### 片商（Studio）
 
 - 優先歸屬至最具體的**子片商（Child Studio）**；無子片商時歸屬主商業片商。
-- 獨立創作者作品應歸屬創作者本人的獨立 Studio，切勿歸屬至通用平台名稱（詳見 [片商規範](/zh-tw/guidelines/studios/)）。
+- 獨立創作者作品應歸屬創作者本人的個人 Studio，切勿直接歸屬至平台母片商本身（詳見 [片商規範](/zh-tw/guidelines/studios/)）。
 
 ### 出鏡演員與署名（Performers & `As`）
 

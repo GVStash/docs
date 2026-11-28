@@ -57,7 +57,7 @@ GVStash 依据作品的**第一方官方发行形态**决定建档结构：
 ### 厂牌（Studio）
 
 - 优先归属至最具体的**子厂牌（Child Studio）**；无子厂牌时归属主商业厂牌。
-- 独立创作者作品应归属创作者本人的独立 Studio，切勿归属至通用平台名（详见 [厂牌规范](/zh-cn/guidelines/studios/)）。
+- 独立创作者作品应归属创作者本人的个人 Studio，切勿直接归属至平台母厂牌本身（详见 [厂牌规范](/zh-cn/guidelines/studios/)）。
 
 ### 出镜演员与署名（Performers & `As`）
 

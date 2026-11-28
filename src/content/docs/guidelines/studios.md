@@ -1,6 +1,6 @@
 ---
 title: Studio Guidelines
-description: Studio inclusion criteria, banned studios policy, commercial parent/child hierarchies, standalone independent creator studios, naming, logos, and merging rules.
+description: Studio inclusion criteria, banned studios policy, commercial parent/child hierarchies, independent creator platform networks, naming, logos, and merging rules.
 sidebar:
   order: 3
 ---
@@ -36,13 +36,16 @@ Many commercial GV companies operate as an umbrella network with multiple sub-br
 
 ## 3. Independent Creators & Subscription Platforms
 
-Independent creators frequently publish across multiple subscription platforms and also collaborate with commercial studios.
+Independent creators often publish across multiple subscription platforms and may also appear in releases produced by commercial studios.
 
-- **Standalone top-level Studio**: Create an individual top-level Studio under the creator's official brand or channel name.
-- **No platform-level Parent Studio**: Do **not** nest independent creators under a platform parent studio (such as `OnlyFans` or `JustForFans`), and **never** assign a platform name itself directly as a scene's Studio.
-  - Scenes self-released by the creator belong to the creator's standalone Studio.
-  - Scenes filmed for a commercial studio belong to that commercial studio.
-- **Platform visibility via URLs**: List all of the creator's official subscription platform profiles (OnlyFans, JustForFans, MyFans, Fansly, etc.) in the Studio's **URLs** field so users can immediately see where they publish.
+- **One Studio per creator**: Create **one** individual Studio under the creator's official brand or channel name. Do **not** split the same creator into multiple duplicate Studios across platforms (e.g., separate entries for OnlyFans and JustForFans).
+  - Self-released scenes belong to the creator's own Studio.
+  - Scenes filmed for a commercial studio belong directly to that commercial studio.
+- **Platform as Parent Studio**:
+  - **Single-platform creators**: Nest the creator's Studio under the corresponding platform Parent Studio (such as `OnlyFans`, `JustForFans`, `MyFans`, `Fansly`, or `ManyVids`).
+  - **Multi-platform creators**: Nest under the creator's **primary or original release platform**. If activity is evenly split across platforms, pick one and **keep the initially chosen Parent Studio stable**—do not toggle back and forth unless the creator permanently retires the original platform and migrates.
+- **Never assign a platform directly to a scene**: Platform Parent Studios exist solely to group creator sub-studios and must **never** be attached directly as a scene's Studio.
+- **Platform visibility via URLs**: List **all** of the creator's active official platform profile URLs (OnlyFans, JustForFans, MyFans, Fansly, etc.) in the Studio's **URLs** field.
 - **Disambiguating name collisions**: Keep the creator's Studio name clean; append a concise qualifier (such as `Name (Creator)`) **only** when necessary to distinguish it from an identically named commercial studio.
 
 ## 4. Naming, Aliases & URLs
