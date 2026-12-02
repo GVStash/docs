@@ -1,6 +1,6 @@
 ---
-title: 標籤規範（Tags）
-description: 受控標籤治理、核心標註原則、來源優先順序、12 大完整分類體系以及新標籤提案與清理流程。
+title: 標籤
+description: 受控標籤治理、核心標註原則、來源優先順序、標籤分類規則以及新標籤提案與清理流程。
 sidebar:
   order: 4
 ---
@@ -24,6 +24,17 @@ sidebar:
 4. **英文主名稱與多語言別名**：
    - 每個標籤統一採用規範的**英文主名稱**並保持大小寫風格一致。
    - 常見的英文同義詞、中文與日文對應詞及地區習慣用語統一歸入 **Tag Aliases**（標籤別名），確保使用者以任意語言搜尋皆能精準命中同一個標準標籤。
+5. **嚴禁使用暗示未成年的用語**：嚴禁建立、提議、設定別名或在場景中使用任何表明或暗示演員未滿 18 歲的標籤。包括但不限於 `Teen`, `Boy`, `Young Boy`, `Schoolboy`, `Underage`, `Shota`, `少年`, `正太`, `未成年`, `中学生`, `高校生`, `男子校生`, `ショタ`，以及任何語言中的同義詞。此禁令同樣適用於標籤主名稱、別名與標籤說明。
+   - 違反此規則的提議或編輯將被立即駁回。蓄意或屢次違反者，依 [零容忍紅線](/zh-tw/overview/#5-零容忍紅線) 處理並永久停權。
+   - **官方標題不能作為此類標籤的依據**：如官方標題或簡介中含有此類用語，應依原樣保留官方標題（見 [場景](/zh-tw/guidelines/scenes/)），但絕不能據此加入任何標籤。
+6. **不設年齡標籤；人設標籤須有官方設定依據**：
+   - 不得建立或使用表示年齡或年齡區間的標籤（如 `18–22`、`Young Adult`、`20s`）。演員的真實年齡只透過其檔案中經核實的生日記錄，Stash 會自動計算其在每部作品中的年齡。
+   - `Daddy`、`Mature`、`DILF`、`Age Gap` 等人設與關係標籤，當作品本身如此設定角色時可使用：官方標題、簡介或片商官網標籤，或片中明確的設定（對白或角色設定）。絕不能依據演員看起來的年齡加入。
+   - 學校相關標籤僅限大學階段，歸入 **Locations & Settings**（地點與環境）分類（`College`、`Classroom`）。高中及以下階段的標籤一律禁止（見第 5 條）。
+7. **有意義地出現才打標籤**：只有內容明顯呈現、佔場景一定時長或是場景重點時，才打對應標籤。
+   - 幾秒鐘的鏡頭、背景物品、一閃而過的動作不打標籤。
+   - 官方分場景時，每個場景只打該場景裡出現的內容。整部正片可以打其中任何一段出現的內容。
+   - 拿不準時寧可不打。
 
 ## 3. 場景打標籤的來源優先順序
 
@@ -35,36 +46,19 @@ sidebar:
 4. **官方片商文字簡介與官方站標籤**
 5. **第三方詮釋資料與介紹**
 
-## 4. 完整標籤分類體系（12 大分類）
+## 4. 標籤分類
 
-GVStash 於三大頂級分組（`People`、`Action`、`Scene`）下劃分了 **12 個細粒度分類**，以確保隨著資料庫規模成長，各類概念依然邊界清晰、互不重疊：
+每個標籤只屬於**一個分類**，每個分類歸屬於 stash-box 固定的三大分組之一：
 
-### People 分組（人物維度）
+- **People**：演員的外形特徵與所扮演的人設。
+- **Action**：場景中發生的行為。
+- **Scene**：場景設定與作品本身，如陣容、人物關係、服裝、地點、劇情與製作形式。
 
-| 分類（Category） | 覆蓋範圍與範例 |
-| :--- | :--- |
-| **Body Type & Build**（體型身材） | 整體體型與身材類型（`Bear`、`Twink`、`Muscular`、`Jock`、`Otter`、`Chub`、`Slim`、`Stocky`） |
-| **Physical Features**（體貌與生理特徵） | 可觀察的外貌與生理特徵（`Hairy`、`Smooth`、`Beard`、`Mustache`、`Tattooed`、`Pierced`、`Uncut`、`Cut`、`Big Cock`、`Glasses`） |
-| **Age & Archetype**（年齡感與人設） | 年齡感定位與典型人設（`Daddy`、`Mature`、`College`、`DILF`、`Straight/Str8`、`Military`、`Athlete`） |
-| **Relationships & Dynamics**（關係與權力張力） | 人物關係與支配張力（`Real Couple`、`Boss/Employee`、`Coach/Athlete`、`Dom/Sub`、`Interracial`、`Age Gap`） |
+現行的標籤與分類清單以站內 **Tags** 和 **Categories** 頁面為準，本指南不再列出。
 
-### Action 分組（行為維度）
-
-| 分類（Category） | 覆蓋範圍與範例 |
-| :--- | :--- |
-| **Sexual Acts**（性行為） | 核心性行為與玩法（`Anal`、`Oral`、`Rimjob`、`Handjob`、`Frottage`、`Bareback`、`Condom`、`Flip-Fuck`、`Masturbation`） |
-| **Positions**（體位姿勢） | 具體體位與姿勢（`Doggy Style`、`Missionary`、`Cowboy`、`69`、`Standing`、`Spooning`、`Piledriver`） |
-| **Cum & Climax**（射精與高潮） | 射精方式與高潮呈現（`Creampie`、`Facial`、`Swallow`、`Cum on Body`、`Cum Kiss`、`Hands-Free Cum`、`Multiple Orgasms`） |
-| **Fetish, Kink & Toys**（戀物、BDSM 與器具） | 戀物癖好、BDSM 與道具器具（`BDSM`、`Bondage`、`Fisting`、`Watersports`、`Feet`、`Armpit`、`Spanking`、`Dildo`、`Plug`、`Sling`） |
-
-### Scene 分組（場景維度）
-
-| 分類（Category） | 覆蓋範圍與範例 |
-| :--- | :--- |
-| **Clothing & Gear**（服飾與裝備） | 服裝、戀物裝備與鞋襪（`Suit`、`Uniform`、`Sportswear`、`Jockstrap`、`Underwear`、`Leather`、`Rubber`、`Socks`、`Sneakers`） |
-| **Locations & Settings**（地點與環境） | 拍攝地點與空間環境（`Bedroom`、`Office`、`Gym`、`Locker Room`、`Outdoors`、`Bathhouse`、`Hotel`、`Public`） |
-| **Group Size & Format**（人數與製作形式） | 參演人數規模與製作形態（`Solo`、`Duo`、`Threesome`、`Group`、`Orgy`、`POV`、`Amateur`、`Uncensored`、`Behind the Scenes`、`Compilation`） |
-| **Theme, Audio & Meta**（主題、音訊與元資訊） | 劇情主題、音訊特徵與技術屬性（`Roleplay`、`Massage`、`Dirty Talk`、`No Dialogue`、`Subtitled`、`Vintage`、`VR`、`Vertical Video`） |
+- **依主要含義歸類**：標籤歸入與該詞主要描述內容相符的分類。
+- **一詞多義須拆分**：同一個詞有兩種不同含義時，拆成兩個名稱不同的標籤，各歸各類，並在兩者的說明中註明區別（如人設 `Daddy` 與體型 `Dad Bod`）。
+- **爭議處理**：分類歸屬有爭議時，由管理員在 `#tag-proposals` 定奪。
 
 ## 5. 新標籤提案、別名與清理規範
 
@@ -74,7 +68,7 @@ GVStash 於三大頂級分組（`People`、`Action`、`Scene`）下劃分了 **1
 
 請於 [官方 Discord 伺服器](https://discord.gg/XsTMFpMWH) 的 `#tag-proposals` 頻道發文提案，並附上以下資訊：
 
-1. **建議的英文主名稱**以及歸屬的 **分類（Category）**（自上述 12 類中選擇）。
+1. **建議的英文主名稱**以及歸屬的 **分類（Category）**（見第 4 節）。
 2. **簡明客觀的定義**，確保全體編輯與審核員理解一致。
 3. **建議的別名**（英文同義詞及常用的中文、日文對應詞，如有）。
 4. **使用範例** *（選填）*：如有站內相關場景連結歡迎附上。在社群早期發展階段，暫不硬性設定最低站內場景數量門檻，標籤管理員將綜合定義清晰度與分類價值進行評估。

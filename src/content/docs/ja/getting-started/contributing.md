@@ -1,5 +1,5 @@
 ---
-title: GVStash への貢献方法
+title: 貢献方法
 description: READ から EDIT・VOTE への権限昇格ステップ、EDIT 申請方法、および初回編集前チェックリスト。
 sidebar:
   order: 2
@@ -19,7 +19,7 @@ GVStash はコミュニティの協働によって支えられています。す
 
 ## `EDIT` 権限の申請方法
 
-1. [基本原則・収録範囲](/ja/overview/) および [シーン](/ja/guidelines/scenes/)・[出演者](/ja/guidelines/performers/)・[スタジオ](/ja/guidelines/studios/)・[タグ](/ja/guidelines/tags/)・[編集・投票](/ja/guidelines/voting/) の各ガイドラインを熟読してください。
+1. [基本原則と収録範囲](/ja/overview/) および [シーン](/ja/guidelines/scenes/)・[出演者](/ja/guidelines/performers/)・[スタジオ](/ja/guidelines/studios/)・[タグ](/ja/guidelines/tags/)・[編集と投票](/ja/guidelines/voting/) の各ガイドラインを熟読してください。
 2. [公式 Discord サーバー](https://discord.gg/XsTMFpMWH) に参加し、編集内容について確認が必要になった際に連絡が取れる状態を保ってください。
 3. `#edit-applications` チャンネルに簡単な申請を提出し、モデレーターの承認をお待ちください。
 

@@ -1,5 +1,5 @@
 ---
-title: Stash 客户端配置
+title: Stash 配置
 description: 将本地 Stash 实例接入 GVStash，实现元数据刮削、视频指纹匹配与场景草稿提交。
 sidebar:
   order: 1
@@ -36,8 +36,8 @@ GVStash **不托管也不分发**任何视频文件，仅索引元数据、官�
 GVStash 高度依赖视频指纹——尤其是感知哈希（`pHash`）——即使本地文件名各不相同，也能精准识别对应场景。
 
 1. 在 Stash 中前往 **Settings → Tasks**（设置 → 任务）。
-2. 在 **Generate** 选项下勾选 **Perceptual Hashes (pHash)** 与 **OSHash**。
-3. 在运行 **Identify** 之前，先对媒体库执行 **Generate** 任务。
+2. 对媒体库运行 **Scan**。扫描时 Stash 会自动计算每个文件的 `OSHash`。
+3. 在 **Generate** 选项下勾选 **Perceptual Hashes (pHash)**，并在运行 **Identify** 之前先执行 **Generate** 任务。
 
 ## 4. 识别与刮削媒体库
 
@@ -57,4 +57,16 @@ GVStash 高度依赖视频指纹——尤其是感知哈希（`pHash`）——�
 
 :::tip
 未正式提交的草稿将在 **24 小时后自动过期**。提交草稿前，请务必确认该场景已生成有效的 `pHash` 指纹。
+:::
+
+## 6. 为已有场景提交指纹
+
+为 GVStash 上已有的场景补充你的文件指纹，能帮助所有人匹配到同一部作品：
+
+1. 在本地 Stash 中打开 **Scenes → Tagger**，来源选择 **GVStash**。
+2. 搜索场景并逐个核对匹配结果，只有确认是同一部作品时才保存匹配。
+3. 点击 Tagger 页面上方的 **Submit Fingerprints**，提交已保存匹配的指纹。
+
+:::caution
+只提交已确认匹配的文件指纹。带水印、去码、AI 修复、AI 放大或剪辑过的文件，一律不得提交指纹（见 [场景](/zh-cn/guidelines/scenes/)）。如果提交了错误的指纹，请向版主举报。
 :::

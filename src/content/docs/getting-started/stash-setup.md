@@ -1,5 +1,5 @@
 ---
-title: Stash Client Setup
+title: Stash Setup
 description: Connect your local Stash instance to GVStash for metadata scraping, video fingerprint matching, and scene draft submissions.
 sidebar:
   order: 1
@@ -36,8 +36,8 @@ Never share your API Key publicly or expose it in screenshots or support message
 GVStash relies on video fingerprints—especially perceptual hashes (`pHash`)—to match scenes accurately regardless of filenames.
 
 1. In Stash, go to **Settings → Tasks**.
-2. Under **Generate**, enable **Perceptual Hashes (pHash)** and **OSHash**.
-3. Run **Generate** on your library before running **Identify**.
+2. Run **Scan** on your library. Stash computes each file's `OSHash` automatically during the scan.
+3. Under **Generate**, enable **Perceptual Hashes (pHash)**, then run **Generate** before running **Identify**.
 
 ## 4. Identify & Scrape Your Library
 
@@ -57,4 +57,16 @@ New scenes on GVStash must be submitted from a local Stash client as drafts so e
 
 :::tip
 Unsubmitted drafts expire automatically after **24 hours**. Always make sure your local scene has a valid `pHash` before submitting a draft.
+:::
+
+## 6. Submit Fingerprints to Existing Scenes
+
+Adding your fingerprints to scenes that already exist on GVStash helps everyone match the same release:
+
+1. Open **Scenes → Tagger** in your local Stash and select **GVStash** as the source.
+2. Search your scenes and check each match carefully. Save a match only when it is clearly the same release.
+3. Click **Submit Fingerprints** at the top of the Tagger to send the fingerprints of the saved matches.
+
+:::caution
+Only submit fingerprints for files you have confirmed as matches. Never submit fingerprints from watermarked, decensored, AI-restored, AI-upscaled, or edited files (see the [Scenes](/guidelines/scenes/) page). If you submitted a wrong fingerprint, report it to the moderators.
 :::

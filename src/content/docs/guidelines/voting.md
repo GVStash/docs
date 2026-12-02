@@ -1,5 +1,5 @@
 ---
-title: Edits & Voting Guidelines
+title: Edits & Voting
 description: Edit comments, tiered sourcing standards, bulk-edit approval, voting thresholds, destructive edit cooldowns, and community voting etiquette.
 sidebar:
   order: 5
@@ -9,7 +9,7 @@ Peer review and community voting protect the accuracy of GVStash. Good editorial
 
 ## 1. Edit Comments & Sourcing
 
-All edit comments and on-site review notes must be written in **English**.
+All edit comments and on-site review notes must be written in **English**. Instead of quoting non-English source text, link the source page directly (reviewers verify it there). Short quotes in the original language are allowed but not required.
 
 ### Tiered Sourcing Requirements
 
@@ -27,6 +27,13 @@ All edit comments and on-site review notes must be written in **English**.
 - **Updating pending edits**: Every open edit may be updated up to **3 times**. When a reviewer flags a fixable issue, update your open edit rather than abandoning it.
 - **Cancelling edits**: You may cancel your own open edit if submitted by mistake, but **cancellations are permanent and cannot be undone**.
 - **Bulk edits & script-assisted submissions**: Before running large-scale updates, studio-wide renames, or automated/script-assisted batch submissions, **request prior approval** in the `#bulk-edits` channel on our [official Discord server](https://discord.gg/XsTMFpMWH). Starting with a small test batch is strongly recommended so reviewers are not flooded.
+  - **What counts as a bulk edit**: more than **30 edits of the same kind in one day** (for example, adding codes or changing the same tag across many entries), or **any script-assisted or automated submission**, regardless of count.
+
+### Conflicting Edits & Vandalism
+
+- **Pending edits on the same entry**: Before submitting, check the entry for open edits. If an open edit already makes the same change, comment or vote on it instead of submitting a duplicate. An edit that changes different content (for example, one edit changes tags and yours completes the performer list) may be submitted separately.
+- **No edit wars**: Once a change to a field has been reverted, do not submit it a third time. Example: A changes a scene's release date from `2019-05-01` to `2019-06-15`, B changes it back, and A should not change it again. Instead, both sides post their sources on our [official Discord server](https://discord.gg/XsTMFpMWH) and an administrator makes the final call.
+- **Vandalism**: If you find a malicious edit (such as a nonsense rename, cleared fields, or deliberately wrong performers), submit an edit restoring the previous values and link the malicious edit in your edit comment. Also report it in `#report` so administrators can handle the account.
 
 ## 3. Voting Mechanics & Thresholds
 
@@ -58,12 +65,12 @@ Repeated blind voting, unexplained `NO` votes, retaliatory voting, vote solicita
 
 ### Merging Duplicate Records
 
-- **Preserve the stronger target**: Merge into the older entry or the entry with more valid fingerprints and linked records so existing StashID bindings are not disrupted.
+- **Choose the merge target in this order**: (1) more linked records (linked scenes for performers and studios, valid fingerprints for scenes); (2) higher data quality; (3) earlier creation date.
 - Always document objective proof that both entries represent the same entity in the **Edit Comment**.
 
 ### Deleting Records
 
 Deletion is strictly limited to:
 
-- Content violating [Zero-Tolerance Prohibitions](/overview/#5-zero-tolerance-prohibitions) (also report immediately to **`admin@gvstash.org`**).
+- Content violating [Zero-Tolerance Prohibitions](/overview/#5-zero-tolerance-prohibitions) (also report immediately by email to **`admin@gvstash.org`** or in the Discord **`#report`** channel).
 - Fabricated, empty, or clearly out-of-scope entries that cannot be merged into a valid record.

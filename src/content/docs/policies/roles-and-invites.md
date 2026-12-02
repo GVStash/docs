@@ -1,5 +1,5 @@
 ---
-title: Roles, Invites & Conduct
+title: Roles & Invites
 description: Invite-only access, account roles, EDIT applications, API fair use, community etiquette, graduated moderation, and appeals.
 sidebar:
   order: 1
@@ -9,9 +9,15 @@ GVStash operates as an invite-only community with email activation to maintain d
 
 ## 1. Invite-Only Access
 
+GVStash is not publicly accessible: all content requires signing in, and new accounts can only be registered with an invite.
+
+:::caution[Adults Only (18+)]
+Invites may only be given to adults aged **18 or older**. Every user must confirm that they are 18 or older when registering. Accounts found to belong to minors will be closed immediately.
+:::
+
 There are two legitimate ways to join GVStash:
 
-1. **Member invites**: Active contributors in good standing periodically receive invite codes based on their approved contributions.
+1. **Member invites**: Active contributors in good standing may receive invite codes based on their approved contributions.
 2. **Community applications**: Prospective members may apply via our [official Discord server](https://discord.gg/XsTMFpMWH) and confirm familiarity with GVStash guidelines.
 
 :::danger[No Buying, Selling, or Public Distribution of Invites]
@@ -35,7 +41,7 @@ Buying, selling, trading, or publicly posting invite codes is strictly prohibite
 
 ### Upgrading from `READ` to `EDIT`
 
-1. Read our [General Principles & Content Scope](/overview/) and entity guidelines carefully.
+1. Read our [Principles & Scope](/overview/) page and entity guidelines carefully.
 2. Join our [official Discord server](https://discord.gg/XsTMFpMWH) and remain **reachable** there so moderators and reviewers can contact you if issues arise with your edits. Remaining unreachable long-term may result in edit privileges being paused.
 3. Submit a short request in the `#edit-applications` channel; applications are reviewed individually by moderators.
 
@@ -45,7 +51,7 @@ Buying, selling, trading, or publicly posting invite codes is strictly prohibite
 - **Protect your API Key**: Never share your personal API Key publicly or lend it to others. You are responsible for all activity performed under your key.
 - **Anti-scraping & reasonable personal automation**:
   - **Prohibited**: Full-database scraping, automated bulk downloading of hosted images, or excessive traffic that degrades service stability.
-  - **Permitted**: Normal Stash client integration and **reasonable personal scripts or lightweight automation** for your own library, provided requests remain respectful and non-abusive. *(Large batch metadata edits still require prior `#bulk-edits` approval per the [Edits & Voting Guidelines](/guidelines/voting/).)*
+  - **Permitted**: Normal Stash client integration and **reasonable personal scripts or lightweight automation** for your own library, provided requests remain respectful and non-abusive. *(Large batch metadata edits still require prior `#bulk-edits` approval per the [Edits & Voting](/guidelines/voting/) page.)*
 
 ## 4. Community Conduct, Discord Safety & Moderation
 
@@ -58,4 +64,8 @@ Buying, selling, trading, or publicly posting invite codes is strictly prohibite
 2. **Privilege restriction**: Suspending or revoking `VOTE`, `EDIT`, or invite privileges for repeated carelessness, vote abuse, or unresponsiveness.
 3. **Temporary suspension or permanent ban**: For malicious vandalism, harassment, scraping abuse, ban evasion, or any violation of [Zero-Tolerance Prohibitions](/overview/#5-zero-tolerance-prohibitions).
 
-Moderation actions are recorded in audit logs retained for **30 days** to keep enforcement fair and accountable. If you believe an action was taken in error, you may submit a polite appeal via **`admin@gvstash.org`** or by contacting moderators on Discord.
+Moderation actions are recorded on the affected account and kept permanently to keep enforcement fair and accountable (see [Data Retention & User Privacy](/policies/dmca-and-privacy/#4-data-retention--user-privacy)). If you believe an action was taken in error, you may submit a polite appeal via **`admin@gvstash.org`** or by contacting moderators on Discord.
+
+- **Who reviews**: Appeals are reviewed by an administrator who was not involved in the original action.
+- **Timeframe**: You will usually receive a response within **7 days**. The action stays in effect while the appeal is reviewed.
+- **One appeal per action**: Each action may be appealed once, unless you have new evidence.

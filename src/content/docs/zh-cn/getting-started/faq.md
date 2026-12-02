@@ -1,5 +1,5 @@
 ---
-title: 常见问题（FAQ）
+title: 常见问题
 description: 关于 GVStash 常用术语、场景草稿过期、查重技巧、编辑被拒常见原因、权限解锁以及问题反馈渠道的高频解答。
 sidebar:
   order: 3
@@ -13,7 +13,7 @@ sidebar:
 
 ## 2. 为什么不能直接在网页端空白新建场景？
 
-GVStash 要求所有新建场景必须通过**本地 Stash 客户端提交草稿（Draft）**，从而确保每条新场景都附带真实的视频指纹（`pHash`、`OSHash`）与准确的时长和分辨率信息，避免产生无指纹空壳条目。具体操作步骤见 [Stash 客户端配置](/zh-cn/getting-started/stash-setup/#5-提交场景草稿draft)。
+GVStash 要求所有新建场景必须通过**本地 Stash 客户端提交草稿（Draft）**，从而确保每条新场景都附带真实的视频指纹（`pHash`、`OSHash`）与准确的时长和分辨率信息，避免产生无指纹空壳条目。具体操作步骤见 [Stash 配置](/zh-cn/getting-started/stash-setup/#5-提交场景草稿draft)。
 
 ## 3. 我从 Stash 提交的草稿不见了，是怎么回事？
 
@@ -47,4 +47,5 @@ GVStash 要求所有新建场景必须通过**本地 Stash 客户端提交草稿
 ## 7. 发现错误指纹、想提议新标签、报备批量编辑或举报违规该去哪里？
 
 - **错误指纹反馈、新标签提案、批量编辑报备与日常答疑**：请前往 [官方 Discord 服务器](https://discord.gg/XsTMFpMWH) 对应频道发帖（如 `#tag-proposals`、`#bulk-edits`）。
-- **违禁内容举报、DMCA 版权图片下架、演员隐私移除与申诉**：请直接发送邮件至 **`admin@gvstash.org`**（详见 [DMCA、隐私与下架政策](/zh-cn/policies/dmca-and-privacy/)）。
+- **违禁内容举报**：发送邮件至 **`admin@gvstash.org`**，或使用 Discord 的 **`#report`** 频道，该频道仅版主和管理员可见（详见 [DMCA 与隐私](/zh-cn/policies/dmca-and-privacy/)）。
+- **DMCA 版权图片下架、演员隐私移除与申诉**：请直接发送邮件至 **`admin@gvstash.org`**，无需 GVStash 或 Discord 账号（详见 [DMCA 与隐私](/zh-cn/policies/dmca-and-privacy/)）。

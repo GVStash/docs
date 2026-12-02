@@ -1,5 +1,5 @@
 ---
-title: 常見問題（FAQ）
+title: 常見問題
 description: 關於 GVStash 常用術語、場景草稿過期、查重技巧、編輯被拒常見原因、權限解鎖以及問題回報管道的高頻解答。
 sidebar:
   order: 3
@@ -13,7 +13,7 @@ sidebar:
 
 ## 2. 為什麼不能直接在網頁端空白新建場景？
 
-GVStash 要求所有新建場景必須透過**本機 Stash 用戶端提交草稿（Draft）**，從而確保每筆新場景皆附帶真實的影片指紋（`pHash`、`OSHash`）與準確的片長和解析度資訊，避免產生無指紋空殼條目。具體操作步驟見 [Stash 用戶端設定](/zh-tw/getting-started/stash-setup/#5-提交場景草稿draft)。
+GVStash 要求所有新建場景必須透過**本機 Stash 用戶端提交草稿（Draft）**，從而確保每筆新場景皆附帶真實的影片指紋（`pHash`、`OSHash`）與準確的片長和解析度資訊，避免產生無指紋空殼條目。具體操作步驟見 [Stash 設定](/zh-tw/getting-started/stash-setup/#5-提交場景草稿draft)。
 
 ## 3. 我從 Stash 提交的草稿不見了，是怎麼回事？
 
@@ -47,4 +47,5 @@ GVStash 要求所有新建場景必須透過**本機 Stash 用戶端提交草稿
 ## 7. 發現錯誤指紋、想提議新標籤、報備批次編輯或檢舉違規該去哪裡？
 
 - **錯誤指紋回報、新標籤提案、批次編輯報備與日常答疑**：請前往 [官方 Discord 伺服器](https://discord.gg/XsTMFpMWH) 對應頻道發文（如 `#tag-proposals`、`#bulk-edits`）。
-- **違禁內容檢舉、DMCA 版權圖片下架、演員隱私移除與申訴**：請直接寄信至 **`admin@gvstash.org`**（詳見 [DMCA、隱私與下架政策](/zh-tw/policies/dmca-and-privacy/)）。
+- **違禁內容檢舉**：寄信至 **`admin@gvstash.org`**，或使用 Discord 的 **`#report`** 頻道，該頻道僅板主和管理員可見（詳見 [DMCA 與隱私](/zh-tw/policies/dmca-and-privacy/)）。
+- **DMCA 版權圖片下架、演員隱私移除與申訴**：請直接寄信至 **`admin@gvstash.org`**，無需 GVStash 或 Discord 帳號（詳見 [DMCA 與隱私](/zh-tw/policies/dmca-and-privacy/)）。

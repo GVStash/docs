@@ -1,6 +1,6 @@
 ---
-title: Tag Guidelines
-description: Controlled tag governance, core tagging principles, source priority hierarchy, complete 12-category taxonomy, and tag proposal/cleanup workflow.
+title: Tags
+description: Controlled tag governance, core tagging principles, source priority hierarchy, tag categories, and tag proposal/cleanup workflow.
 sidebar:
   order: 4
 ---
@@ -24,6 +24,17 @@ To maintain taxonomy quality, creating, renaming, categorizing, merging, and del
 4. **Canonical English primary name with multilingual aliases**:
    - Every tag uses a standardized **English primary name** with consistent capitalization.
    - Common English synonyms, Chinese and Japanese equivalents, and regional terminology are stored under **Tag Aliases** so users searching in any language find the same canonical tag.
+5. **Strictly prohibited — terms implying minors**: Never create, propose, alias, or apply any tag that states or suggests that a performer is under 18. This includes, but is not limited to, `Teen`, `Boy`, `Young Boy`, `Schoolboy`, `Underage`, `Shota`, `少年`, `正太`, `未成年`, `中学生`, `高校生`, `男子校生`, `ショタ`, and any equivalent term in any language. The ban applies to tag primary names, aliases, and descriptions alike.
+   - Proposals or edits that break this rule are rejected immediately. Deliberate or repeated attempts are treated as a violation of the [Zero-Tolerance Prohibitions](/overview/#5-zero-tolerance-prohibitions) and result in a permanent ban.
+   - **Official titles are not a tagging source for this**: If an official title or synopsis contains such a term, keep the official title as published (see the [Scenes](/guidelines/scenes/) page), but never use that wording as a basis for any tag.
+6. **No age tags; persona tags require official framing**:
+   - Do not create or apply tags that state an age or an age range (such as `18–22`, `Young Adult`, or `20s`). A performer's real age is recorded only through the verified birthdate on their profile, and Stash calculates their age at each release automatically.
+   - Persona and relationship tags such as `Daddy`, `Mature`, `DILF`, or `Age Gap` may be applied when the release itself frames the character that way: the official title, synopsis, or studio site tags, or explicit framing in the scene (dialogue or role setup). Never apply them based on how old a performer looks.
+   - School-related tags are limited to college or university level and belong to **Locations & Settings** (`College`, `Classroom`). Tags for high school or any lower school level are prohibited (see principle 5).
+7. **Tag only meaningful content**: Apply a tag only when the content is clearly shown, lasts a meaningful part of the scene, or is a focus of it.
+   - Do not tag a few seconds of footage, background objects, or a passing action.
+   - For officially split scenes, tag each scene only with what appears in that scene. A full movie may carry tags for content from any of its parts.
+   - When in doubt, leave the tag off.
 
 ## 3. Source Priority for Scene Tagging
 
@@ -35,36 +46,19 @@ Tag what is **actually depicted** in the release—never trust clickbait titles 
 4. **Official studio descriptions and site tags**
 5. **Third-party metadata and descriptions**
 
-## 4. Complete Tag Categories (12-Category Taxonomy)
+## 4. Tag Categories
 
-GVStash organizes all tags into **12 distinct categories** under three top-level groups (`People`, `Action`, and `Scene`) to prevent conceptual overlap as the database grows:
+Every tag belongs to exactly **one category**, and every category belongs to one of three top-level groups fixed by stash-box:
 
-### People Group
+- **People**: what the performers look like and the personas they play.
+- **Action**: what happens in the scene.
+- **Scene**: the scene's setup and the release itself, such as cast, relationships, clothing, location, storyline, and production format.
 
-| Category | Scope & Examples |
-| :--- | :--- |
-| **Body Type & Build** | Overall physique and build (`Bear`, `Twink`, `Muscular`, `Jock`, `Otter`, `Chub`, `Slim`, `Stocky`) |
-| **Physical Features** | Observable anatomical or appearance traits (`Hairy`, `Smooth`, `Beard`, `Mustache`, `Tattooed`, `Pierced`, `Uncut`, `Cut`, `Big Cock`, `Glasses`) |
-| **Age & Archetype** | Perceived age range and persona archetypes (`Daddy`, `Mature`, `College`, `DILF`, `Straight/Str8`, `Military`, `Athlete`) |
-| **Relationships & Dynamics** | Interpersonal roles and power dynamics (`Real Couple`, `Boss/Employee`, `Coach/Athlete`, `Dom/Sub`, `Interracial`, `Age Gap`) |
+The current list of tags and categories is maintained on the site's **Tags** and **Categories** pages, not in these guidelines.
 
-### Action Group
-
-| Category | Scope & Examples |
-| :--- | :--- |
-| **Sexual Acts** | Core sexual acts and practices (`Anal`, `Oral`, `Rimjob`, `Handjob`, `Frottage`, `Bareback`, `Condom`, `Flip-Fuck`, `Masturbation`) |
-| **Positions** | Specific sexual positions (`Doggy Style`, `Missionary`, `Cowboy`, `69`, `Standing`, `Spooning`, `Piledriver`) |
-| **Cum & Climax** | Ejaculation and climax depictions (`Creampie`, `Facial`, `Swallow`, `Cum on Body`, `Cum Kiss`, `Hands-Free Cum`, `Multiple Orgasms`) |
-| **Fetish, Kink & Toys** | Kink practices, BDSM, and toys/equipment (`BDSM`, `Bondage`, `Fisting`, `Watersports`, `Feet`, `Armpit`, `Spanking`, `Dildo`, `Plug`, `Sling`) |
-
-### Scene Group
-
-| Category | Scope & Examples |
-| :--- | :--- |
-| **Clothing & Gear** | Attire, fetish wear, and footwear (`Suit`, `Uniform`, `Sportswear`, `Jockstrap`, `Underwear`, `Leather`, `Rubber`, `Socks`, `Sneakers`) |
-| **Locations & Settings** | Physical environments and backdrops (`Bedroom`, `Office`, `Gym`, `Locker Room`, `Outdoors`, `Bathhouse`, `Hotel`, `Public`) |
-| **Group Size & Format** | Cast count and production format (`Solo`, `Duo`, `Threesome`, `Group`, `Orgy`, `POV`, `Amateur`, `Uncensored`, `Behind the Scenes`, `Compilation`) |
-| **Theme, Audio & Meta** | Narrative framing, audio, and technical metadata (`Roleplay`, `Massage`, `Dirty Talk`, `No Dialogue`, `Subtitled`, `Vintage`, `VR`, `Vertical Video`) |
+- **Classify by primary meaning**: Assign a tag to the category that matches what the word mainly describes.
+- **Split words with two meanings**: If a word has two distinct meanings, create two tags with different names, each in its own category, and explain the difference in both descriptions (for example, `Daddy` as a persona and `Dad Bod` as a body type).
+- **Disputes**: Administrators decide disputed categories in `#tag-proposals`.
 
 ## 5. Proposing New Tags, Aliases & Tag Cleanup
 
@@ -74,7 +68,7 @@ Before submitting a proposal, search both existing **tag names and aliases** to 
 
 Post proposals in the `#tag-proposals` channel on our [official Discord server](https://discord.gg/XsTMFpMWH) with:
 
-1. **Proposed English primary name** and target **Category** (from the 12 categories above).
+1. **Proposed English primary name** and target **Category** (see Section 4).
 2. **Concise, objective definition** so voters and editors apply it consistently.
 3. **Suggested aliases** (English synonyms plus common Chinese/Japanese terms where applicable).
 4. **Usage examples** *(optional)*: Links to relevant GVStash scenes if available. During GVStash's early growth stage, there is no rigid minimum scene-count requirement—Tag Editors evaluate proposals based on clarity and taxonomy value.

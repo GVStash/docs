@@ -1,5 +1,5 @@
 ---
-title: Frequently Asked Questions
+title: FAQs
 description: Common questions about GVStash terminology, scene drafts, deduplication, edit rejections, permissions, and reporting issues.
 sidebar:
   order: 3
@@ -13,7 +13,7 @@ sidebar:
 
 ## 2. Why can't I create a new Scene directly on the website?
 
-GVStash requires new scenes to be submitted as **Drafts from a local Stash client** so that every newly created scene comes with authentic video fingerprints (`pHash` / `OSHash`) and accurate duration/resolution data rather than empty placeholder records. See [Stash Client Setup](/getting-started/stash-setup/#5-submit-a-scene-draft) for step-by-step instructions.
+GVStash requires new scenes to be submitted as **Drafts from a local Stash client** so that every newly created scene comes with authentic video fingerprints (`pHash` / `OSHash`) and accurate duration/resolution data rather than empty placeholder records. See [Stash Setup](/getting-started/stash-setup/#5-submit-a-scene-draft) for step-by-step instructions.
 
 ## 3. My submitted draft disappeared—what happened?
 
@@ -41,10 +41,11 @@ Remember: every pending edit can be updated up to **3 times**—check reviewer n
 
 ## 6. How do I unlock `EDIT` or `VOTE` permissions?
 
-- **`EDIT`**: Read the guidelines, join our [official Discord server](https://discord.gg/XsTMFpMWH), and submit a brief request in `#edit-applications` (see [Contributing to GVStash](/getting-started/contributing/)).
+- **`EDIT`**: Read the guidelines, join our [official Discord server](https://discord.gg/XsTMFpMWH), and submit a brief request in `#edit-applications` (see [Contributing](/getting-started/contributing/)).
 - **`VOTE`**: Unlocks automatically once you reach **10 approved edits**.
 
 ## 7. Where do I report wrong fingerprints, new tags, bulk edits, or violations?
 
 - **Wrong fingerprints, tag proposals, bulk-edit approval, and general questions**: Post in the corresponding channel on our [official Discord server](https://discord.gg/XsTMFpMWH) (`#tag-proposals`, `#bulk-edits`, etc.).
-- **Prohibited content, DMCA image takedowns, performer privacy requests, and moderation appeals**: Email **`admin@gvstash.org`** directly (see our [DMCA, Privacy & Takedown Policy](/policies/dmca-and-privacy/)).
+- **Prohibited content**: Email **`admin@gvstash.org`** or use the **`#report`** channel on Discord, which only moderators and administrators can read (see our [DMCA & Privacy](/policies/dmca-and-privacy/) page).
+- **DMCA image takedowns, performer privacy requests, and moderation appeals**: Email **`admin@gvstash.org`** directly; no GVStash or Discord account is needed (see our [DMCA & Privacy](/policies/dmca-and-privacy/) page).

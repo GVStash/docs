@@ -1,6 +1,6 @@
 ---
-title: 标签规范（Tags）
-description: 受控标签治理、核心标注原则、来源优先级、12 大完整分类体系以及新标签提案与清理流程。
+title: 标签
+description: 受控标签治理、核心标注原则、来源优先级、标签分类规则以及新标签提案与清理流程。
 sidebar:
   order: 4
 ---
@@ -24,6 +24,17 @@ sidebar:
 4. **英文主名称与多语言别名**：
    - 每个标签统一采用规范的**英文主名称**并保持大小写风格一致。
    - 常见的英文同义词、中文与日文对应词及地区习惯用语统一归入 **Tag Aliases**（标签别名），确保用户使用任意语言检索都能精准命中同一个标准标签。
+5. **严禁使用暗示未成年的用语**：严禁创建、提议、设置别名或在场景中使用任何表明或暗示演员未满 18 岁的标签。包括但不限于 `Teen`, `Boy`, `Young Boy`, `Schoolboy`, `Underage`, `Shota`, `少年`, `正太`, `未成年`, `中学生`, `高校生`, `男子校生`, `ショタ`，以及任何语言中的同义词。此禁令同样适用于标签主名称、别名和标签说明。
+   - 违反此规则的提议或编辑将被立即驳回。蓄意或屡次违反者，按 [零容忍红线](/zh-cn/overview/#5-零容忍红线) 处理并永久封禁。
+   - **官方标题不能作为此类标签的依据**：如官方标题或简介中含有此类用语，应按原样保留官方标题（见 [场景](/zh-cn/guidelines/scenes/)），但绝不能据此添加任何标签。
+6. **不设年龄标签；人设标签须有官方设定依据**：
+   - 不得创建或使用表示年龄或年龄区间的标签（如 `18–22`、`Young Adult`、`20s`）。演员的真实年龄只通过其档案中经核实的生日记录，Stash 会自动计算其在每部作品中的年龄。
+   - `Daddy`、`Mature`、`DILF`、`Age Gap` 等人设与关系标签，当作品本身如此设定角色时可使用：官方标题、简介或厂牌官网标签，或片中明确的设定（对白或角色设定）。绝不能依据演员看起来的年龄添加。
+   - 学校相关标签仅限大学阶段，归入 **Locations & Settings**（地点与环境）分类（`College`、`Classroom`）。高中及以下阶段的标签一律禁止（见第 5 条）。
+7. **有意义地出现才打标签**：只有内容明显呈现、占场景一定时长或是场景重点时，才打对应标签。
+   - 几秒钟的镜头、背景物品、一闪而过的动作不打标签。
+   - 官方分场景时，每个场景只打该场景里出现的内容。整部正片可以打其中任何一段出现的内容。
+   - 拿不准时宁可不打。
 
 ## 3. 场景打标签的来源优先级
 
@@ -35,36 +46,19 @@ sidebar:
 4. **官方厂牌文字简介与官方站标签**
 5. **第三方元数据与介绍**
 
-## 4. 完整标签分类体系（12 大分类）
+## 4. 标签分类
 
-GVStash 在三大顶级分组（`People`、`Action`、`Scene`）下划分了 **12 个细粒度分类**，以确保随着数据库规模增长，各类概念依然边界清晰、互不重叠：
+每个标签只属于**一个分类**，每个分类归属于 stash-box 固定的三大分组之一：
 
-### People 分组（人物维度）
+- **People**：演员的外形特征与所扮演的人设。
+- **Action**：场景中发生的行为。
+- **Scene**：场景设定与作品本身，如阵容、人物关系、服装、地点、剧情与制作形式。
 
-| 分类（Category） | 覆盖范围与示例 |
-| :--- | :--- |
-| **Body Type & Build**（体型身材） | 整体体型与身材类型（`Bear`、`Twink`、`Muscular`、`Jock`、`Otter`、`Chub`、`Slim`、`Stocky`） |
-| **Physical Features**（体貌与生理特征） | 可观察的外貌与生理特征（`Hairy`、`Smooth`、`Beard`、`Mustache`、`Tattooed`、`Pierced`、`Uncut`、`Cut`、`Big Cock`、`Glasses`） |
-| **Age & Archetype**（年龄感与人设） | 年龄感定位与典型人设（`Daddy`、`Mature`、`College`、`DILF`、`Straight/Str8`、`Military`、`Athlete`） |
-| **Relationships & Dynamics**（关系与权力张力） | 人物关系与支配张力（`Real Couple`、`Boss/Employee`、`Coach/Athlete`、`Dom/Sub`、`Interracial`、`Age Gap`） |
+现行的标签与分类清单以站内 **Tags** 和 **Categories** 页面为准，本指南不再列出。
 
-### Action 分组（行为维度）
-
-| 分类（Category） | 覆盖范围与示例 |
-| :--- | :--- |
-| **Sexual Acts**（性行为） | 核心性行为与玩法（`Anal`、`Oral`、`Rimjob`、`Handjob`、`Frottage`、`Bareback`、`Condom`、`Flip-Fuck`、`Masturbation`） |
-| **Positions**（体位姿势） | 具体体位与姿势（`Doggy Style`、`Missionary`、`Cowboy`、`69`、`Standing`、`Spooning`、`Piledriver`） |
-| **Cum & Climax**（射精与高潮） | 射精方式与高潮呈现（`Creampie`、`Facial`、`Swallow`、`Cum on Body`、`Cum Kiss`、`Hands-Free Cum`、`Multiple Orgasms`） |
-| **Fetish, Kink & Toys**（恋物、BDSM 与器具） | 恋物癖好、BDSM 与道具器具（`BDSM`、`Bondage`、`Fisting`、`Watersports`、`Feet`、`Armpit`、`Spanking`、`Dildo`、`Plug`、`Sling`） |
-
-### Scene 分组（场景维度）
-
-| 分类（Category） | 覆盖范围与示例 |
-| :--- | :--- |
-| **Clothing & Gear**（服饰与装备） | 服装、恋物装备与鞋袜（`Suit`、`Uniform`、`Sportswear`、`Jockstrap`、`Underwear`、`Leather`、`Rubber`、`Socks`、`Sneakers`） |
-| **Locations & Settings**（地点与环境） | 拍摄地点与空间环境（`Bedroom`、`Office`、`Gym`、`Locker Room`、`Outdoors`、`Bathhouse`、`Hotel`、`Public`） |
-| **Group Size & Format**（人数与制作形式） | 参演人数规模与制作形态（`Solo`、`Duo`、`Threesome`、`Group`、`Orgy`、`POV`、`Amateur`、`Uncensored`、`Behind the Scenes`、`Compilation`） |
-| **Theme, Audio & Meta**（主题、音频与元信息） | 剧情主题、音频特征与技术属性（`Roleplay`、`Massage`、`Dirty Talk`、`No Dialogue`、`Subtitled`、`Vintage`、`VR`、`Vertical Video`） |
+- **按主要含义归类**：标签归入与该词主要描述内容相符的分类。
+- **一词多义须拆分**：同一个词有两种不同含义时，拆成两个名称不同的标签，各归各类，并在两者的说明中注明区别（如人设 `Daddy` 与体型 `Dad Bod`）。
+- **争议处理**：分类归属有争议时，由管理员在 `#tag-proposals` 定夺。
 
 ## 5. 新标签提案、别名与清理规范
 
@@ -74,7 +68,7 @@ GVStash 在三大顶级分组（`People`、`Action`、`Scene`）下划分了 **1
 
 请在 [官方 Discord 服务器](https://discord.gg/XsTMFpMWH) 的 `#tag-proposals` 频道发帖提案，并附上以下信息：
 
-1. **建议的英文主名称**以及归属的 **分类（Category）**（从上述 12 类中选择）。
+1. **建议的英文主名称**以及归属的 **分类（Category）**（见第 4 节）。
 2. **简明客观的定义**，确保全体编辑与审核员理解一致。
 3. **建议的别名**（英文同义词及常用的中文、日文对应词，如有）。
 4. **使用示例** *（选填）*：如有站内相关场景链接欢迎附上。在社区早期发展阶段，暂不硬性设定最低站内场景数量门槛，标签管理员将综合定义清晰度与分类价值进行评估。

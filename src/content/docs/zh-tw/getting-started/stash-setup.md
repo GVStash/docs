@@ -1,5 +1,5 @@
 ---
-title: Stash 用戶端設定
+title: Stash 設定
 description: 將本機 Stash 執行個體連接至 GVStash，實現詮釋資料刮削、影片指紋比對與場景草稿提交。
 sidebar:
   order: 1
@@ -36,8 +36,8 @@ GVStash **不託管也不分發**任何影片檔案，僅索引詮釋資料、�
 GVStash 高度仰賴影片指紋——尤其是感知雜湊（`pHash`）——即使本機檔名各不相同，也能精準識別對應場景。
 
 1. 在 Stash 中前往 **Settings → Tasks**（設定 → 任務）。
-2. 在 **Generate** 選項下勾選 **Perceptual Hashes (pHash)** 與 **OSHash**。
-3. 在執行 **Identify** 之前，先對媒體庫執行 **Generate** 任務。
+2. 對媒體庫執行 **Scan**。掃描時 Stash 會自動計算每個檔案的 `OSHash`。
+3. 在 **Generate** 選項下勾選 **Perceptual Hashes (pHash)**，並在執行 **Identify** 之前先執行 **Generate** 任務。
 
 ## 4. 識別與刮削媒體庫
 
@@ -57,4 +57,16 @@ GVStash 高度仰賴影片指紋——尤其是感知雜湊（`pHash`）——�
 
 :::tip
 未正式提交的草稿將於 **24 小時後自動過期**。提交草稿前，請務必確認該場景已產生有效的 `pHash` 指紋。
+:::
+
+## 6. 為既有場景提交指紋
+
+為 GVStash 上既有的場景補充你的檔案指紋，能幫助所有人比對到同一部作品：
+
+1. 在本機 Stash 中開啟 **Scenes → Tagger**，來源選擇 **GVStash**。
+2. 搜尋場景並逐一核對比對結果，只有確認是同一部作品時才儲存比對。
+3. 點擊 Tagger 頁面上方的 **Submit Fingerprints**，提交已儲存比對的指紋。
+
+:::caution
+只提交已確認比對的檔案指紋。帶浮水印、去碼、AI 修復、AI 放大或剪輯過的檔案，一律不得提交指紋（見 [場景](/zh-tw/guidelines/scenes/)）。如果提交了錯誤的指紋，請向板主檢舉。
 :::

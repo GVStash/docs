@@ -1,5 +1,5 @@
 ---
-title: Contributing to GVStash
+title: Contributing
 description: How new members progress from READ to EDIT and VOTE, plus a checklist before submitting your first edit.
 sidebar:
   order: 2
@@ -19,7 +19,7 @@ GVStash thrives on community collaboration. Every addition, correction, merge, o
 
 ## How to Apply for `EDIT` Access
 
-1. Read our [General Principles & Content Scope](/overview/) and the guidelines for [Scenes](/guidelines/scenes/), [Performers](/guidelines/performers/), [Studios](/guidelines/studios/), [Tags](/guidelines/tags/), and [Edits & Voting](/guidelines/voting/).
+1. Read our [Principles & Scope](/overview/) page and the guidelines for [Scenes](/guidelines/scenes/), [Performers](/guidelines/performers/), [Studios](/guidelines/studios/), [Tags](/guidelines/tags/), and [Edits & Voting](/guidelines/voting/).
 2. Join our [official Discord server](https://discord.gg/XsTMFpMWH) and stay reachable there so moderators and reviewers can contact you if questions come up about your submissions.
 3. Submit a short request in the `#edit-applications` channel for moderator review.
 

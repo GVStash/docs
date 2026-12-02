@@ -1,5 +1,5 @@
 ---
-title: よくある質問（FAQ）
+title: よくある質問
 description: StashID や pHash の用語解説、ドラフトの有効期限、重複検索のコツ、編集否決の主な理由、権限解放、各種報告窓口について。
 sidebar:
   order: 3
@@ -13,7 +13,7 @@ sidebar:
 
 ## 2. なぜ Web 画面から直接新規シーンを作成できないのですか？
 
-すべての新規シーンに正確な動画フィンガープリント（`pHash`・`OSHash`）と再生時間・解像度データを含め、フィンガープリントのない空エントリを防ぐため、GVStash では**ローカルの Stash クライアントからのドラフト提出**を必須としています。手順は [Stash クライアント設定](/ja/getting-started/stash-setup/#5-シーンのドラフトを提出する) を参照してください。
+すべての新規シーンに正確な動画フィンガープリント（`pHash`・`OSHash`）と再生時間・解像度データを含め、フィンガープリントのない空エントリを防ぐため、GVStash では**ローカルの Stash クライアントからのドラフト提出**を必須としています。手順は [Stash 設定](/ja/getting-started/stash-setup/#5-シーンのドラフトを提出する) を参照してください。
 
 ## 3. 提出したドラフトが消えてしまいました。なぜですか？
 
@@ -41,10 +41,11 @@ Stash から送信したドラフトは [gvstash.org/drafts](https://gvstash.org
 
 ## 6. `EDIT` や `VOTE` 権限はどうすれば解放されますか？
 
-- **`EDIT`**：ガイドライン熟読後、[公式 Discord サーバー](https://discord.gg/XsTMFpMWH) に参加し `#edit-applications` チャンネルで申請してください（詳細は [GVStash への貢献方法](/ja/getting-started/contributing/) を参照）。
+- **`EDIT`**：ガイドライン熟読後、[公式 Discord サーバー](https://discord.gg/XsTMFpMWH) に参加し `#edit-applications` チャンネルで申請してください（詳細は [貢献方法](/ja/getting-started/contributing/) を参照）。
 - **`VOTE`**：承認済み編集が累計 **10 件**に達すると自動で解放されます。
 
 ## 7. 誤ったフィンガープリント・新規タグ提案・一括編集申請・違反通報の窓口は？
 
 - **誤ったフィンガープリント報告、新規タグ提案、一括編集申請、一般的な質問**：[公式 Discord サーバー](https://discord.gg/XsTMFpMWH) の該当チャンネル（`#tag-proposals`、`#bulk-edits` 等）へ投稿してください。
-- **禁止コンテンツ通報、DMCA 画像削除申請、出演者プライバシー申請、モデレーションへの異議申し立て**：**`admin@gvstash.org`** へ直接メールでお問い合わせください（詳細は [DMCA・プライバシー・削除ポリシー](/ja/policies/dmca-and-privacy/) を参照）。
+- **禁止コンテンツ通報**：**`admin@gvstash.org`** へのメール、または Discord の **`#report`** チャンネル（モデレーターと管理者のみ閲覧可能）をご利用ください（詳細は [DMCA とプライバシー](/ja/policies/dmca-and-privacy/) を参照）。
+- **DMCA 画像削除申請、出演者プライバシー申請、モデレーションへの異議申し立て**：**`admin@gvstash.org`** へ直接メールでお問い合わせください。GVStash・Discord アカウントは不要です（詳細は [DMCA とプライバシー](/ja/policies/dmca-and-privacy/) を参照）。
